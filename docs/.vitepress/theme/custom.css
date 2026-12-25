@@ -43,7 +43,21 @@
   }
 }
 
-/* 2. 瑞士国际主义平面设计风格微调：图例宽度按黄金比例（约正文的 61.8%~72%）居中呈现 */
+/* 2. 首页 Hero 排版微调：放宽副标题与标语最大宽度，避免无意义折行 */
+@media (min-width: 960px) {
+  .VPHero .name,
+  .VPHero .text,
+  .VPHero .tagline {
+    max-width: 780px !important;
+  }
+
+  .VPHero .text {
+    font-size: 44px !important;
+    line-height: 1.25 !important;
+  }
+}
+
+/* 3. 瑞士国际主义平面设计风格微调：图例宽度按黄金比例（约正文的 61.8%~72%）居中呈现 */
 .vp-doc figure.book-figure {
   margin: 1.85rem auto;
   padding: 0.85rem 1rem;

@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: Grid Systems in Graphic Design
-  text: A visual communication manual for graphic designers, typographers and three-dimensional designers
-  tagline: Josef Müller-Brockmann · Arthur Niggli Ltd. (1981)
+  text: Visual Communication & Spatial Order
+  tagline: Josef Müller-Brockmann · Arthur Niggli Ltd., 1981
   actions:
     - theme: brand
       text: Start Reading
@@ -15,9 +15,9 @@ hero:
 
 features:
   - title: Author
-    details: Josef Müller-Brockmann
-  - title: Original Edition
-    details: Arthur Niggli Ltd., 1981 · 176 pages, 357 examples and illustrations
-  - title: Bilingual & Layout Preview
-    details: Switch seamlessly between English and Simplified Chinese, with optional original book spread previews
+    details: Josef Müller-Brockmann (1914–1996), a leading figure of the Swiss International Typographic Style.
+  - title: Grid & Proportion
+    details: From paper formats, column width, and leading to constructing 8-, 20-, and 32-field typographic grids.
+  - title: From Print to Space
+    details: Extending constructive order across books, periodicals, corporate identity, and three-dimensional exhibitions.
 ---
