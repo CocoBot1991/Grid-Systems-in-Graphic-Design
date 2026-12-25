@@ -2,9 +2,6 @@
 
 📖 **在线阅读（VitePress 网页版）**：https://cocobot1991.github.io/Grid-Systems-in-Graphic-Design/
 
-- **第 11 章样章（简体中文）**：https://cocobot1991.github.io/Grid-Systems-in-Graphic-Design/chapters/11-margin-proportions
-- **Chapter 11 Sample (English)**：https://cocobot1991.github.io/Grid-Systems-in-Graphic-Design/en/chapters/11-margin-proportions
-
 基于 **VitePress** 构建的《平面设计中的网格系统》（Josef Müller-Brockmann 著）中英双语网页阅读版。
 
 ## 特性
