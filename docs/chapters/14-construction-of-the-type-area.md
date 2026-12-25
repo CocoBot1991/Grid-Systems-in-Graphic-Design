@@ -21,9 +21,15 @@ import { withBase } from 'vitepress'
 
 在接下来的案例中，我们将列举出设计师可能会面临的各种问题。
 
+<div class="book-spread">
+<div class="spread-text">
+
 每个案例的情况各有不同，因为经济、社会和文化环境一直都处于变化之中，这些变化也会在心理和社会层面上不断影响着设计。
 
 正如每一个问题都是新鲜和与众不同的，网格也需要不断地变化来满足需求。这就意味着设计师必须带着开放的心态，客观地去分析和解决每一个新的问题。这类工作的难度在于设计师总会遇到各种各样的设计要求。比如，一份小报的设计不存在着太大的困难，但对于一份日报来说，版面通常会有十栏或者更多栏，还有许多不同的栏目和附加的广告板块，这不仅需要设计师的设计能力强，还需要他具备一定的应对和组织能力。因为不断变化的信息需要通过逻辑、秩序以及主次关系来体现在恰当的编排设计中。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p051-01.webp&quot;)" alt="图 1：经典的版心设置10" loading="lazy" />
@@ -45,6 +51,9 @@ import { withBase } from 'vitepress'
   <figcaption>图 4：网格示意图（第 51 页）</figcaption>
 </figure>
 
+</div>
+</div>
+
 对称与非对称的版心设置10，译者注：天头与地脚，切口与订口的比例为1:2的版心布局。
 
 这里要强调的是，这些版心设置的图例只是一些建议而不是现成的解决方案。每项新的设计都有自己需要解决的问题，并产生出不同的结果。图1展示的是一种在对页中对称的版心布局，并留有很宽的订口（back margin）。这类版心适用于书籍设计。
@@ -65,9 +74,15 @@ import { withBase } from 'vitepress'
 
 栏数越多，文本所使用的字号就必须越小，但前提是每一行必须至少由7个单词组成。
 
+<div class="book-spread">
+<div class="spread-text">
+
 设计一个通栏的版面与设计一个八栏的版面都需要同样的技巧和敏锐的判断力。因为如果想要得到良好的版面效果，那么每一个单栏的字号、文本行长度、行距、栏宽都应具有功能性的关联，这样才能创造出引人入胜的设计。
 
 三栏和四栏的版心三栏、四栏和八栏的版心当窄栏与宽栏进行组合时，必须注意字号是否与栏宽匹配。换句话说，就是宽栏字号必须比窄栏字号大一些，只有这样才能保证版心的平衡以及版面中统一的节奏感。对于设计师来说，如果想在设计中寻找一个能满足所有需求的版心，最好的办法就是先画一个小稿，并不
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p055-01.webp&quot;)" alt="图 5：网格示意图（第 55 页）" loading="lazy" />
@@ -89,9 +104,18 @@ import { withBase } from 'vitepress'
   <figcaption>图 8：网格示意图（第 55 页）</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 断地进行修改完善。如果开本事先就关系就越容易被事先查验。为了获得一个最佳的版心，设计师在画草图时应思考以下几个问题：共有多少图片？
 
 4.在这些图片中有多少是大尺寸这还没有结束，除了以上几个问题外，设计版心时还需要考虑一些形是否应该设置一个较宽的页边距，让版心看起来更加轻盈？或者是
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p056-01.webp&quot;)" alt="图 9：网格示意图（第 56 页）" loading="lazy" />
@@ -113,8 +137,10 @@ import { withBase } from 'vitepress'
   <figcaption>图 12：网格示意图（第 56 页）</figcaption>
 </figure>
 
-否应该增加页边距的宽度和减少它的高度？每项具体的设计都会出现各种各样的问题，这些问题不可能只是通过一个简单的理论来解决，而是需要我们因地制宜。所以，在实际应用中，版心的高度和宽度取决于页面的大小和页边距的比例关系。
+</div>
+</div>
 
+否应该增加页边距的宽度和减少它的高度？每项具体的设计都会出现各种各样的问题，这些问题不可能只是通过一个简单的理论来解决，而是需要我们因地制宜。所以，在实际应用中，版心的高度和宽度取决于页面的大小和页边距的比例关系。
 <OriginalPagePreview
   lang="zh"
   :pages="[

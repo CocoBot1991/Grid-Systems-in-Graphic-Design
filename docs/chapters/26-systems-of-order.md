@@ -9,6 +9,9 @@ import { withBase } from 'vitepress'
 
 # 古代和现代的秩序系统
 
+<div class="book-spread">
+<div class="spread-text">
+
 勒·柯布西耶《模度》卷1，第77页：“秩序是真正的生命之匙”。
 
 在自然界里，秩序系统主导着生命和物质的生长和构造。对秩序的不断探寻，使得人类与其他物种区别开来，就连最原始的人类也曾创造出令人叹为观止的几何式装饰图案。这种通过秩序来统治混乱的欲望反映了人类的深层次精神需求。
@@ -22,6 +25,9 @@ import { withBase } from 'vitepress'
 哲学家、建筑师和艺术家，从毕达哥拉斯、维特鲁威、维拉尔、德，奥内库尔、丟勒到勒·柯布西耶，他们在创作时对比例原理的研究都给我们留下了宝贵的经验，让我们可以轻松地领略到他们各个时期的数学魅力。
 
 本章列出了各类与数学有关的插图，并把古代和当代的案例进行对照，旨在向读者演示秩序的数学原理是如何超越时间，并对人类的艺术创作起到深远影响的。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p159-01.webp&quot;)" alt="图 1：网格示意图（第 159 页）" loading="lazy" />
@@ -42,6 +48,9 @@ import { withBase } from 'vitepress'
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p160-02.webp&quot;)" alt="图 4：勒·柯布西耶《模度》，卷一" loading="lazy" />
   <figcaption>图 4：勒·柯布西耶《模度》，卷一</figcaption>
 </figure>
+
+</div>
+</div>
 
 人体比例标准，维特鲁威／勒·柯布西耶出的人体被认为是美的标准。勒·柯布西耶在他的著作《模度》中这样描述道：“雅典帕特农神庙、印度寺庙、哥特式教堂都是按照精准的测量和计算建成的，这些测量和计算构成了一本建造法典，一个条理清晰的系统，甚至体现了本质的统一性。此外，历世历代野蛮残暴的统治者、高等文明的忠实守卫者、古埃及人、迦勒底人、古希腊人等都通过‘测量'来兴建土木。那他们究竟是用什么工具来进行测量呢？这些工具不但永恒不变，而且还相当珍贵。因为它们都和人体有关。这些度量衡都有名字：“布长"（ell）源自臂长，“位”（digit）源自手指脚趾，“英尺”（foot）原意为“脚”，“拃”（span）是拇指到小指的距离，而pace即为步长等等。我们必须尊重这个事实：这些度量衡都曾是人体的重要部位，因此从一开始就非常适合在建造小屋、宅院、寺庙的过程中用于丈量。“勒、柯布西耶的《模度》是他依据数学逻辑与人体比例的关系发展出来的一套测量体系。
 
@@ -133,9 +142,15 @@ A古埃及象形文字从左至右，从上至下分别为：人、王、神、�
 
 右边的案例是本书作者的工作室以方形网格为基础、为瑞士联邦铁路设计的一套图形标志。这些图形标志的基本元素是通过特定的长度和宽度设计出来的，从而形成了一个完整统一的视觉系统。
 
+<div class="book-spread">
+<div class="spread-text">
+
 这套系统的视觉统一性非常重要。一方面，人们可以从图形标志中
 
 Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容易识别，这样也避免了产生误解。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p164-01.webp&quot;)" alt="图 5：约瑟夫，米勒-布罗克曼，展览海报，1980年" loading="lazy" />
@@ -146,6 +161,12 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p164-02.webp&quot;)" alt="图 6：网格示意图（第 164 页）" loading="lazy" />
   <figcaption>图 6：网格示意图（第 164 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 字体编排设计
 
@@ -163,6 +184,9 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
 
 的结构和审美的品质，千万不能受时尚潮流的影响而主观滥用。心比例、文字分栏、页边距和页面大小。许多人也曾尝试用黄金分割来设计版面的比例。
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p165-01.webp&quot;)" alt="图 7：约翰·塞巴斯蒂安·巴赫，1685—1750年" loading="lazy" />
   <figcaption>图 7：约翰·塞巴斯蒂安·巴赫，1685—1750年</figcaption>
@@ -172,6 +196,12 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p165-02.webp&quot;)" alt="图 8：一号奏鸣曲，无伴奏小提琴奏鸣曲" loading="lazy" />
   <figcaption>图 8：一号奏鸣曲，无伴奏小提琴奏鸣曲</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 音乐和艺术就像是数学的两姐妹。与艺术一样，音乐也以自然规律为基础。毕达哥拉斯提出了整数与协和音程有相互关系。柏拉图也认为数字是和音的基础。正如建筑、绘画和雕塑等视觉艺术要遵循造型、颜色和比例的法则一样，音符、节抽、旋律和
 
@@ -185,6 +215,9 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
 
 十二音系统代替了和音和旋律，为音乐创建了一套全新、统一的法则，并为我们开启了一个可以连续想象的世界。
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p166-01.webp&quot;)" alt="图 9：柱形宫殿的外表浮雕，米特拉遗址，墨西哥" loading="lazy" />
   <figcaption>图 9：柱形宫殿的外表浮雕，米特拉遗址，墨西哥</figcaption>
@@ -195,11 +228,20 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <figcaption>图 10：网格示意图（第 166 页）</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 建筑外观装饰建筑的装饰可以从各种不同的角度来考察和评判。有些装饰采用了和建筑本体相同的材料和颜色，而有些装饰可以采用不同的材料并和建筑其他部分不一样。同样，建筑外观的装饰既可以源于建筑的设计风格，也可以有自己独特的风格。
 
 如果能采用与建筑本身同样的材质，以一种结构元素、结构单元的形式嵌入主体，在建筑外观上以正负形的方式凸出或凹陷，对建筑的比例以吸收、演绎、变化的形式去匹配整体理念、适应建筑的风格，这样的装饰才是最有说服力的。
 
 苏黎世Hongg区市政中心的混凝土浮雕，吉川静子，1973年
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p167-01.webp&quot;)" alt="图 11：网格示意图（第 167 页）" loading="lazy" />
@@ -220,6 +262,12 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p168-02.webp&quot;)" alt="图 14：网格示意图（第 168 页）" loading="lazy" />
   <figcaption>图 14：网格示意图（第 168 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 绘画
 
@@ -243,6 +291,9 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
 
 《百老汇爵士乐》及其比例图示，皮特·蒙德里安，1872—1944年特、蒙德里安，其作品体现的就是一种纯粹的数理关系。从那时起，一种以数学为思维导向的艺术流派逐渐成长起来，并受到人们广泛地关注。他也是20世纪唯一一个一直坚定自我创作路线的艺术流派。
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p169-01.webp&quot;)" alt="图 15：桂离宫，京都，日本" loading="lazy" />
   <figcaption>图 15：桂离宫，京都，日本</figcaption>
@@ -252,6 +303,12 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p169-02.webp&quot;)" alt="图 16：网格示意图（第 169 页）" loading="lazy" />
   <figcaption>图 16：网格示意图（第 169 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 建筑设计就是将数学转化到空间里。在亚洲、地中海地区和中美洲，其伟大的建筑成就足以证明一种高度的秩序系统的存在。即使在它们的原始时期，简单的建筑结构也能体现出人类对和谐比例的理解和追求。在日本，住宅和寺庙建筑的比例都是基于榻榻米的大小，即1:2的长
 
@@ -273,6 +330,9 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
 
 来规划和设计建筑。20世纪，勒·柯布西耶发现了一种比例方法—“模度”，这是一种
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p170-01.webp&quot;)" alt="图 17：椅子，16世纪中期，法国" loading="lazy" />
   <figcaption>图 17：椅子，16世纪中期，法国</figcaption>
@@ -283,9 +343,18 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <figcaption>图 18：网格示意图（第 170 页）</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 产品设计人类日常使用的生活用具其造型往往受制于生产成本和实际用途这两种因素。比如，家居用品必须满足特定的实用功能，这种实用功能体现在材料运用、使用方法和设计造型上。时至今日，“产品设计必须优先考虑其功能性“的这个原则从未动摇。不仅如此，技术的发展将会带来全新的材料、生产方式、生活方式和工作方式，以及不同的审美标准和人体工程学。所以，现代的设计师必须具备比前辈们更加广泛的知识才能应对生活需求的变迁。很多杰出的设计师总是能把握艺术与功能之间的平衡，并在造型设计、比例关系和材料运用上赋予产品一种迷人的气质。
 
 旋转扶手椅，“670”，查尔斯·伊姆斯，美国，1955年，赫曼米勒出品
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p171-01.webp&quot;)" alt="图 19：水晶宫，世界博览会，伦敦，1851年" loading="lazy" />
@@ -297,9 +366,18 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <figcaption>图 20：第70届世界博览会的御祭广场，大阪，日本</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 构件决定了建筑的结构。
 
 展馆建筑设计往单独设计一栋建筑物的传统被-种实用、整体的设计理念所取代，并规定了预制构件的标准间距，使构件的垂直部位按相同的模式重复。用这用了同样的方式来搭建。与水晶宫相比，御祭广场的设计模式更为开放，承重柱之间的间隔也更大。这些柱子的体积巨大，在整个建筑中显得非常醒目。此外，水晶宫用的建筑材料是单色的，而丹下健三的御祭广场使用的则是彩色的。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p172-01.webp&quot;)" alt="图 21：米利都城的城区规划，公元前479年" loading="lazy" />
@@ -310,6 +388,12 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p172-02.webp&quot;)" alt="图 22：网格示意图（第 172 页）" loading="lazy" />
   <figcaption>图 22：网格示意图（第 172 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 城市规划设计古代远东和近东地区的城市规划类似如今的欧洲和美洲，都是基于一种合理的网格式格局。建于公元前479年的古希腊米利都城就是从两种不同大小的网状格局中发展起来的。这座城市坐落在一个半岛上，所以城市的格局也顺应了这样的地貌。网格中留出了神庙、浴场及其他公
 
@@ -325,11 +409,16 @@ Gleis读取准确的信息；另一方面，无论旅客在哪个车站都很容
 
 右图是勒·柯布西耶给巴黎新市中心做的城区规划（未曾实施），它也是基于一种网格结构，并根据当时城市发展的情况做出了相应的调整。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/26-systems-of-order/fig-p173-01.webp&quot;)" alt="图 23：网格示意图（第 173 页）" loading="lazy" />
   <figcaption>图 23：网格示意图（第 173 页）</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

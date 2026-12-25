@@ -9,9 +9,15 @@ import { withBase } from 'vitepress'
 
 # Leading
 
+<div class="book-spread">
+<div class="spread-text">
+
 Leading calls for just as close attention as the width of the lines. For, like lines which are too long or too short, leading can also affect the type area and hence the readability of the text. Lines that are too narrowly set impair reading speed because the upper and lower line are both taken in by the eye at the same time. The eye cannot focus on excessively close lines so accurately that one line alone is read without the immediate surrounding area also entering the visual field. The eye is distracted, and the reader expends energy in the wrong place and tires more easily. The same also holds true in respect of lines that are too widely spaced. The reader has trouble in linking up with the next line, his uncertainty grows, and fatigue sets in earlier. Good leading can carry the eye optically from one line to the next, giving it confidence and stability, and enabling it to absorb and remember more easily what has been read. Where reading is smooth and easy, the meaning content of the words is grasped more clearly; they acquire more character and expression and etch themselves more sharply on the mind. Proper leading is one of the most important factors in obtaining a harmonious and functional type area which is aesthetically pleasing and will stand the test of time. Another point calling for attention concerns the type area containing 3,4 or more different type sizes. To ensure a regular and attractive typographic design the leads for the various type sizes must be adjusted to one another. The size of the leads determines the number of lines that can be accommodated on
 
 a printed page. The larger the leads, the smaller the number of lines that can be placed on a page.
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/10-leading/fig-p035-01.webp&quot;)" alt="Fig. 1: Lines with 7-pt. sans serif, 4-, 2+, 3 and 4-pt. leading Werfen wir einen Blick auf das, Jahre geleistet worden ist, so" loading="lazy" />
@@ -32,6 +38,9 @@ a printed page. The larger the leads, the smaller the number of lines that can b
   <img :src="withBase(&quot;/images/figures/shared/10-leading/fig-p035-04.webp&quot;)" alt="Fig. 4: Illustration (p. 35)" loading="lazy" />
   <figcaption>Fig. 4: Illustration (p. 35)</figcaption>
 </figure>
+
+</div>
+</div>
 
 auch
 
@@ -83,9 +92,15 @@ clarity and restfulness. The sciously or unconsciously, set up
 
 is overtaxed and is incapable psychological barriers. Too open
 
+<div class="book-spread">
+<div class="spread-text">
+
 of reading the individual lines a pattern disrupts the cohesion
 
 without at the same time of the text, the lines appear iso "doubling", i. e. reading the lated and figure as independent
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/10-leading/fig-p036-01.webp&quot;)" alt="Fig. 5: Lines with 10-pt. sans serif, solid, 1-, 2- and 4-pt. leading Werfen wir einen Ruckblick Schweiz wahrend der verflossenen" loading="lazy" />
@@ -107,6 +122,9 @@ without at the same time of the text, the lines appear iso "doubling", i. e. rea
   <figcaption>Fig. 8: Illustration (p. 36)</figcaption>
 </figure>
 
+</div>
+</div>
+
 schatzt
 
 auslandischen Zeitungen einmal durch ihre diskr und auch durch die fiir die Ueberschriften und A
@@ -117,9 +135,15 @@ new paragraph can be distinconcentration required leads to
 
 guished optically by an empty fatigue.
 
+<div class="book-spread">
+<div class="spread-text">
+
 line preceding it, by indenting The problem of finding the
 
 the first line, or by an initial letter leading which is right in every or a-small capital. respect and the problem of finding a column width which is appropriate to the size of typeface employed are examined here because they are very closely connected with grid design, Like the right width of column and the right leading, the length of the text is also a factor determining easy legibility. Long text should not only have comparatively wide leading but also be divided up by paragraphing. A
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/10-leading/fig-p037-01.webp&quot;)" alt="Fig. 9: Lines with 10-pt. sans serif, 8 and 16-pt. leading ungen sehr leicht" loading="lazy" />
@@ -136,6 +160,12 @@ the first line, or by an initial letter leading which is right in every or a-sma
   <figcaption>Fig. 11: Illustration (p. 37)</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 ir einen Rickblick auf das, was auf
 
 rend
@@ -151,6 +181,9 @@ oer cm im Gegensatz zu den viel
 ung machen, a8. nt wenigen Ausnahmen
 
 igen Jahrhunderts und der folgenden Epoche Type in which the lines are well leaded soothe the reader's eye while stimulating his mind. If all the points mentioned here have received proper attention, the print will have a classic and timeless look. The great typographers knew and complied with the laws of typography which have remained unchanged for centuries.
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/10-leading/fig-p038-01.webp&quot;)" alt="Fig. 12: Lines with 20-pt. sans serif, 4-, 8, 16- and 32-pt. leading Wer sich der" loading="lazy" />
@@ -172,8 +205,10 @@ igen Jahrhunderts und der folgenden Epoche Type in which the lines are well lead
   <figcaption>Fig. 15: Illustration (p. 38)</figcaption>
 </figure>
 
-What has been said in the foregoing applies to normal type matter as designed for a book, a catalogue, or a brochure. In the case of short texts in press notices, advertisements, etc. the leading is usually decided on aesthetic grounds. In a book of verse leading contributes to the psychological effect and is of particular importance. The typographic presentation of a poem must create tension in the relationship between length of line, size of character, leading and the size of the book page. As a rule wider leading is chosen than for a text in prose. In this way each line is accentuated and its value stressed. A sensitive interplay between good type design, type size, regular spacing between letters and words and open leading can make the formal pattern of a poem into an artistic event.
+</div>
+</div>
 
+What has been said in the foregoing applies to normal type matter as designed for a book, a catalogue, or a brochure. In the case of short texts in press notices, advertisements, etc. the leading is usually decided on aesthetic grounds. In a book of verse leading contributes to the psychological effect and is of particular importance. The typographic presentation of a poem must create tension in the relationship between length of line, size of character, leading and the size of the book page. As a rule wider leading is chosen than for a text in prose. In this way each line is accentuated and its value stressed. A sensitive interplay between good type design, type size, regular spacing between letters and words and open leading can make the formal pattern of a poem into an artistic event.
 <OriginalPagePreview
   lang="en"
   :pages="[

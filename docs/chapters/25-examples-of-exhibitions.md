@@ -25,9 +25,15 @@ import { withBase } from 'vitepress'
 
 作为设计师，他必须熟悉材料和结构；作为建筑师，他必须有能规划和组织空间的功能；作为字体排印师和平面设计师，他必须懂得如何将文本、图片、制图和色彩等信息逻辑地、功能地联系到空间中，并反映出各部分的比例关系；作为室内设计师，他必须能将灯光照明、货架、展柜、家具、会议室融入到一个整体空间。最后，设计师还要负责组织安排展会日程、监控工程质量、获取招标文件以及成本预算等等。
 
+<div class="book-spread">
+<div class="spread-text">
+
 如今，国内和国际展会逐年增加，展会对于经济和商业的影响也日益突显，一些平面设计师也成为了名副其实的展览设计专家。
 
 20世纪七八十年代至今，一种新式的展览空间体系已经发展成型，它基于建筑构造的组合体系，使用统一尺寸的结构元素，通过装配和组合达到不同的空间格局。这种新式的展览空间体系极大地简化了建筑过程、缩短了建筑周期，结构材料还能被多次使用。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p151-01.webp&quot;)" alt="图 1：网格示意图（第 151 页）" loading="lazy" />
@@ -39,6 +45,12 @@ import { withBase } from 'vitepress'
   <figcaption>图 2：网格示意图（第 152 页）</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 一个与“体育“主题相关的展览，由等大的预制展板搭建而成
 
 在实践中，利用网格系统来规划
@@ -47,10 +59,19 @@ import { withBase } from 'vitepress'
 
 上图右侧4块展板展示了图片信空间不断地验证了它的可行性和价值。本页案例展示了设计师是如何严息是如何有效地融入网格系统的。格地组织文本和图片信息，并把观众的注意力引导到展会主题上，同时还不会被展览的其他装饰性配件所干扰。这样如此严谨的设计不但明确了展会的主题，还使观众很容易观看到
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p153-01.webp&quot;)" alt="图 3：网格示意图（第 153 页）" loading="lazy" />
   <figcaption>图 3：网格示意图（第 153 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 “Schweiz”巡回展，由等大的预制展板搭建而成
 
@@ -78,12 +99,24 @@ import { withBase } from 'vitepress'
 
 3/4.标准的支架结构和标准的文字版面5.展览框架结构和屋顶支撑结构构中。通过细节我们还可以看到空间的承重和连接支架也都是基于网格的结构。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p155-01.webp&quot;)" alt="图 4：6.展位和展品的展示全貌" loading="lazy" />
   <figcaption>图 4：6.展位和展品的展示全貌</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 图6是一张精确的展览空间设计图，我们可以从观众的角度清楚地看到整个展览空间的结构。从心理学的角度来看，逻辑严谨和功能突出的空间设计有助于突显展品的特征和优势。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p156-01.webp&quot;)" alt="图 5：网格示意图（第 156 页）" loading="lazy" />
@@ -94,6 +127,12 @@ import { withBase } from 'vitepress'
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p156-02.webp&quot;)" alt="图 6：网格示意图（第 156 页）" loading="lazy" />
   <figcaption>图 6：网格示意图（第 156 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 “Deutschlandsweg“巡回展，由等大的预制展板搭建而成
 
@@ -109,11 +148,16 @@ import { withBase } from 'vitepress'
 
 被悬挂在空中，与地面保持着一定的巡回展出。由于车厢空间狭窄，展览的主体距离。内容被设置在展板的上半部分。这样一来，观众只需沿着车厢走廊移动，
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/25-examples-of-exhibitions/fig-p157-01.webp&quot;)" alt="图 7：网格示意图（第 157 页）" loading="lazy" />
   <figcaption>图 7：网格示意图（第 157 页）</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

@@ -23,95 +23,63 @@ import { withBase } from 'vitepress'
 
 9.译者注：此处指英文。
 
-<figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p031-01.webp&quot;)" alt="图 1：7点的无村线字体、8点行距的栏宽" loading="lazy" />
-  <figcaption>图 1：7点的无村线字体、8点行距的栏宽</figcaption>
-</figure>
+版面编排最重要的问题之一就是畅性，迫使读者的眼睛不断地快速换这个经验才会产生实际作用。如果只字号来做标题，8点的字号来做正文，行。太长或太短的栏宽都会降低阅读如何选择一个合适的栏宽来让阅读变是一些很短的文本，很长或很短的行而且它们会共用相同的栏宽，这时最得更加容易。
 
-Mehrzahl der Falle uberlegen. Oberlegen deshalb, weil solche Arbeiten optisch den Betrachter anziehen, ja cnubersieht, wird takzent in de rein bildliche Darstellung eine umfangreiche Textbeigabe uberfluissig macht, weil sie das zu propagie Nir unterscheiden dabei nach Art und jekt schon durch die Bildwirkung anschaulich erlautert. Diese Schwarz-WeiB-Arbeiten aber erweisenlal zu dem Anteil der reinen Typogra
+的记忆力，因为读者的注意力是十分都不会影响到读者的阅读。
 
-die die Einbeziehung immer net schaft bleiben will“. Die aufgew lange richtig angelegt, wie sie e unter den hier aufgezeigten Be ist, muB schon ungewohnlich pha Falle schon bei Verwendung eint tersuchungen in den USA, die zL erfolgreicher sind als schwarz-w. pbjekten noch vorherrschend ist
-
-版面编排最重要的问题之一就是
-
-畅性，迫使读者的眼睛不断地快速换
-
-这个经验才会产生实际作用。如果只
-
-字号来做标题，8点的字号来做正文，
-
-行。太长或太短的栏宽都会降低阅读如何选择一个合适的栏宽来让阅读变
-
-是一些很短的文本，很长或很短的行
-
-而且它们会共用相同的栏宽，这时最得更加容易。
-
-的记忆力，因为读者的注意力是十分
-
-都不会影响到读者的阅读。
+<div class="book-spread">
+<div class="spread-text">
 
 好是用8点的字号来计算栏的宽度。
 
-版面中的栏宽必须对应合适字
+版面中的栏宽必须对应合适字就像我们之前提到的，栏宽取决有一个经验可以参考，那就是在号，因为太长的栏宽不仅增加了眼睛于字号的大小和文本的数量，20点的的负担，同时也会对阅读者的心理产一个版面中每行大约平均10个单词字号就需要一个宽一点的栏宽，8点生不利的影响。同样，太短的栏宽左右°是比较容易阅读的。当然，只的字号就需要窄一些的栏宽。但在实也会干扰阅读，并打断文本阅读流有在文本有一定量和长度的情况下，际情况中，我们有时会使用20点的
 
-就像我们之前提到的，栏宽取决
-
-有一个经验可以参考，那就是在号，因为太长的栏宽不仅增加了眼睛
-
-于字号的大小和文本的数量，20点的的负担，同时也会对阅读者的心理产
-
-一个版面中每行大约平均10个单词
-
-字号就需要一个宽一点的栏宽，8点生不利的影响。同样，太短的栏宽
-
-左右°是比较容易阅读的。当然，只
-
-的字号就需要窄一些的栏宽。但在实也会干扰阅读，并打断文本阅读流
-
-有在文本有一定量和长度的情况下，际情况中，我们有时会使用20点的
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p032-01.webp&quot;)" alt="图 2：10点的无衬线字体、12点行距的栏宽" loading="lazy" />
-  <figcaption>图 2：10点的无衬线字体、12点行距的栏宽</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p031-spec.webp&quot;)" alt="图：7 点无衬线字体、8 点行距的不同栏宽对比样张（p.31）" loading="lazy" />
+  <figcaption>图：7 点无衬线字体、8 点行距的不同栏宽对比样张（p.31）</figcaption>
 </figure>
 
-Wer sich der Fulle von Druckerzeugnissen aller Art bei einer Sichtundarer Bedeutung ist. Die ers ubersieht, wird notwendig eine strenge Trennung versuchen und dasl uns Arbeiten, die in ihrer C Gruppen unterteilen. Wir unterscheiden dabei nach Art und Anlagetellt sind, gleichviel ob diese zwei Gruppen der Gestaltung und kommen dabei einmal zu dem Anteil dphikers oder Setzers verdan Typographie und zum zweiten zu der Gruppe von Druckerzeugnissen, rwendung von Schmuck, For
+</div>
+</div>
 
-Wer sich der Fulle von uibersieht, wird notwenc Gruppen unterteilen.V zwei Gruppen der Gest Typographie und zum z das rein Typographisch
+<div class="book-spread">
+<div class="spread-text">
 
-合适的行距是决定易读性的首要
+合适的行距是决定易读性的首要眼睛去吸收他们的信息。由于栏宽有因素。如果行距太窄，那么眼睛就容限，设成大字号的标题可能要占到好易被相邻的行干拢，导致阅读时容易几行，而反过来，对于设成小字号串行。所以，应仔细斟酌和避免任何图注来说栏宽就会过大。不过，从易影响阅读节奏的不利因素。
 
-眼睛去吸收他们的信息。由于栏宽有因素。如果行距太窄，那么眼睛就容
+读性和美学的立场来看，这些例外都当然，我们这里所说的并不适用是可以接受的。于单纯的标题设计。在广告中，标题的作用是要醒目突出，并迫使读者的
 
-限，设成大字号的标题可能要占到好易被相邻的行干拢，导致阅读时容易
-
-几行，而反过来，对于设成小字号串行。所以，应仔细斟酌和避免任何
-
-图注来说栏宽就会过大。不过，从易影响阅读节奏的不利因素。
-
-读性和美学的立场来看，这些例外都
-
-当然，我们这里所说的并不适用是可以接受的。于单纯的标题设计。在广告中，标题的作用是要醒目突出，并迫使读者的
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p033-01.webp&quot;)" alt="图 3：12点的无衬线字体、24点行距的栏宽" loading="lazy" />
-  <figcaption>图 3：12点的无衬线字体、24点行距的栏宽</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p032-spec.webp&quot;)" alt="图：8 点无衬线字体、9 点行距的不同栏宽对比样张（p.32）" loading="lazy" />
+  <figcaption>图：8 点无衬线字体、9 点行距的不同栏宽对比样张（p.32）</figcaption>
 </figure>
 
-Art bei einer Sichtung gegeniibersi eiden dabei nac Fuille von Druckerzeugnisse nterteilen.Wiruntersch
+</div>
+</div>
 
-Umfang nac rzeugnisser naig eine str
+<div class="book-spread">
+<div class="spread-text">
 
-当使用大字号的字体排版时，必
-
-须注意不要把版面的页边距设置得太
-
-窄。无论在什么情况下，都应在字体
-
-与版面的边缘之间保留一定的距离。
+当使用大字号的字体排版时，必须注意不要把版面的页边距设置得太窄。无论在什么情况下，都应在字体与版面的边缘之间保留一定的距离。
 
 因为如果两者太贴近的话，就会影响到版面的整体设计。
 
+</div>
+<div class="spread-media">
+
+<figure class="book-figure">
+  <img :src="withBase(&quot;/images/figures/shared/09-width-of-column/fig-p033-spec.webp&quot;)" alt="图：10 点无衬线字体、11 点行距的不同栏宽对比样张（p.33）" loading="lazy" />
+  <figcaption>图：10 点无衬线字体、11 点行距的不同栏宽对比样张（p.33）</figcaption>
+</figure>
+
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

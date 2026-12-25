@@ -53,9 +53,15 @@ Compared with the type area picture grids with 20 fields
 
 with 8 grids, the 20-field version Like the example with
 
+<div class="book-spread">
+<div class="spread-text">
+
 8 fields,
 
 enormously extends the scope the picture grid with 20 fields for variations. should also be provided with exact dimensions. In this way the designer will avoid unclear
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/17-20-grid-fields/fig-p077-01.webp&quot;)" alt="Fig. 1: Illustration (p. 77)" loading="lazy" />
@@ -66,6 +72,9 @@ enormously extends the scope the picture grid with 20 fields for variations. sho
   <img :src="withBase(&quot;/images/figures/shared/17-20-grid-fields/fig-p078-01.webp&quot;)" alt="Fig. 2: er sich der Fille von Dr|lickerzeugnissen jotwendig eine strenge T} ennung nterscheiden dabei nach Art lund en dabei einmal zu dem ae ruckerzeugnissen, bei dene:" loading="lazy" />
   <figcaption>Fig. 2: er sich der Fille von Dr|lickerzeugnissen jotwendig eine strenge T} ennung nterscheiden dabei nach Art lund en dabei einmal zu dem ae ruckerzeugnissen, bei dene:</figcaption>
 </figure>
+
+</div>
+</div>
 
 rt und Anlag e vor allem
 
@@ -93,14 +102,23 @@ a
 
 'on the nature of the job, it will be seen what a wealth of different design possibilities exists.
 
+<div class="book-spread">
+<div class="spread-text">
+
 Many outstanding achievements in visual communication are to simplicity, to the reduction of graphic resources to their bare essentials. In summary it may be said that the designer who is aware of possibilities of variation and combination afforded by this system can be assured of richly varied and satisfying work in his profession.
 
 Examples of layouts with oblong pictures of 4 different sizes Grid diagram 1 shows the grid fields used in examples 2-7. Here square and oblong picture formats are used to occupy the whole width of the page. This creates an impression of generosity in the application of graphic resources. Needless to say, whether or not this solution can be employed depends on the nature of the problem to be solved. No less crucial is the formal quality of the pictures and the text. The organization of the picture area with the aid of the grid is nothing more than a good instrument which, in most instances, proves to be of service.
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/17-20-grid-fields/fig-p085-01.webp&quot;)" alt="Fig. 3: Further examples of designs 20 grid fields" loading="lazy" />
   <figcaption>Fig. 3: Further examples of designs 20 grid fields</figcaption>
 </figure>
+
+</div>
+</div>
 
 Fitichenelementen, soweit sie
 
@@ -138,21 +156,29 @@ texts in conjunction with a is an element of design in the
 
 of typefaces of all sizes and composition.
 
+<div class="book-spread">
+<div class="spread-text">
+
 weights, both roman and italic,
 
 affords the designer wide scope for his talents.
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/17-20-grid-fields/fig-p086-01.webp&quot;)" alt="Fig. 4: Further examples of designs with 20 grid fields" loading="lazy" />
   <figcaption>Fig. 4: Further examples of designs with 20 grid fields</figcaption>
 </figure>
 
+</div>
+</div>
+
 A photograph cut out in the shape of a letter is an extreme form of design which is rarely used. The double function of the "F" — it now stands for the building and now for the character "F"' — usually detracts from the hoped-for effect. The eye either sees the building more prominently than the character "F" or it first sees the "Fas. a letter. What remains in the reader's mind is very often an ambiguous impression left by the obscurities and vagueness of the image.
 
 In the other example, the picture and the typography are very precisely arranged as elements and mutually adjusted. The slender forms of the tubes align with the columns of text. The large coil spring forms a strong contrast to the shapes of the tubes. A solution in which the photographic and text elements are integrated with the composition.
 
 An additional design resource, not discussed here, is colour. The use of colour in photography and in typography adds an extra dimension to the wide field of creative activity.
-
 <OriginalPagePreview
   lang="en"
   :pages="[

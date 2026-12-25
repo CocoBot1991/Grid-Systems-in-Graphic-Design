@@ -27,9 +27,15 @@ in points in the English-American If the printer is to produce
 
 system) whereas, if film-setting accurate work he must have
 
+<div class="book-spread">
+<div class="spread-text">
+
 is the method chosen, the exact dimensions for the type
 
 measurements can be given area and the picture grid. Where inom. traditional printing processes
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/16-8-grid-fields/fig-p073-01.webp&quot;)" alt="Fig. 1: Illustration (p. 73)" loading="lazy" />
@@ -41,12 +47,14 @@ measurements can be given area and the picture grid. Where inom. traditional pri
   <figcaption>Fig. 2: Wer sich der Fulle von Druckerzeugnissen inotwendig eine strenge Trennung</figcaption>
 </figure>
 
+</div>
+</div>
+
 Gestaltung und kommen Gestaltung augenscheinlich die Hand des Gebrauchsgr Diese Arbeiten beziehen ihre Wirkungskraft aus de: scher Mittel, unter denen der typographische Anteil d die Funktion der unbedingt notwendigen Textwieder:
 
 Formats of 8 different sizes available in the 8-field grid In many cases a page with 8 grid fields is sufficient to allow illustrations of various sizes to be accommodated. There are four narrow upright and four wide formats. Depending on the job, the designer can assemble on the same page pictures of various sizes with or without combining them with text. Or he can produce a very varied layout with formats of equal sizes. Even with only 8 grid fields there is a risk that, unless the designer disciplines himself in his use of different picture sizes, the final effect will be restless. Even in the simplest solutions
 
 the designer needs a good sense of composition and a feeling for the rhythmic sequence of pictures and text. The grid system places in the hands of designer no more and no less than a serviceable instrument which makes it possible to create interesting, contrasting and dynamic arrangements of pictures and text but which is in itself no guarantee of success. The fields which are here marked in red for illustrations can of course be filled with drawings, photographs, statistics, illustrations or colour areas.
-
 <OriginalPagePreview
   lang="en"
   :pages="[

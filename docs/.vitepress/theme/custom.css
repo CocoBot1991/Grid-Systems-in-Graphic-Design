@@ -1,6 +1,6 @@
 /* 1. 整体版心收敛 + 目录贴近正文（参考《人月神话》VitePress 布局）
- *    - 恢复 --vp-layout-max-width 为 1360px，让大屏下左侧目录栏自动向中间收拢，不再贴死最左边缘
- *    - 正文保持黄金比例宽度 clamp(720px, 61.8vw, 880px)，并左对齐紧贴目录栏（仅留 36px 呼吸间距）
+ *    - --vp-layout-max-width: 1360px，宽屏下左侧目录栏向页面中央收拢
+ *    - 纯文字章节保持黄金比例宽度 clamp(720px, 61.8vw, 880px)，目录右侧留白 128px
  */
 :root {
   --vp-layout-max-width: 1360px;
@@ -9,6 +9,10 @@
 @media (min-width: 960px) {
   .VPDoc {
     padding: 36px 24px 0 128px !important;
+  }
+
+  .VPDoc:has(.book-spread) {
+    padding: 36px 24px 0 72px !important;
   }
 
   .VPDoc .container {
@@ -23,6 +27,10 @@
     max-width: clamp(720px, 61.8vw, 880px) !important;
     margin: 0 !important;
     padding: 0 16px 96px 0 !important;
+  }
+
+  .VPDoc .content:has(.book-spread) {
+    max-width: 992px !important;
   }
 
   .VPDoc .content-container {
@@ -57,7 +65,81 @@
   }
 }
 
-/* 3. 瑞士国际主义平面设计风格微调：图例宽度按黄金比例（约正文的 61.8%~72%）居中呈现 */
+/* 3. 左文右图双栏对照布局（用于字少图多的图文与排印样张章节） */
+.vp-doc .book-spread {
+  display: grid;
+  grid-template-columns: minmax(260px, 38%) minmax(0, 1fr);
+  gap: 2.25rem;
+  align-items: start;
+  margin: 2rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc .book-spread .spread-text {
+  position: sticky;
+  top: 88px;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+
+.vp-doc .book-spread .spread-text > p:first-child {
+  margin-top: 0;
+}
+
+.vp-doc .book-spread .spread-media {
+  min-width: 0;
+}
+
+.vp-doc .book-spread .spread-media figure.book-figure {
+  margin: 0 0 1.25rem 0;
+  max-width: 100%;
+}
+
+.vp-doc .book-spread .spread-media figure.book-figure:last-child {
+  margin-bottom: 0;
+}
+
+.vp-doc .book-spread .spread-media.multi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.vp-doc .book-spread .spread-media.multi-grid figure.book-figure {
+  margin: 0;
+}
+
+.vp-doc .figure-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.75rem 0;
+}
+
+.vp-doc .figure-gallery figure.book-figure {
+  margin: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 1079px) {
+  .vp-doc .book-spread {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .vp-doc .book-spread .spread-text {
+    position: static;
+  }
+
+  .vp-doc .book-spread .spread-media.multi-grid,
+  .vp-doc .figure-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. 瑞士国际主义平面设计风格微调：单栏独立图例居中呈现 */
 .vp-doc figure.book-figure {
   margin: 1.85rem auto;
   padding: 0.85rem 1rem;
@@ -65,21 +147,21 @@
   border-radius: 6px;
   background: #ffffff;
   text-align: center;
-  max-width: 540px;
+  max-width: 560px;
 }
 
 .vp-doc figure.book-figure img {
   display: block;
   margin: 0 auto;
   max-width: 100%;
-  max-height: 640px;
+  max-height: 680px;
   width: auto;
   height: auto;
 }
 
 .vp-doc figure.book-figure figcaption {
   margin-top: 0.7rem;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 500;
   line-height: 1.5;
   color: #333333;

@@ -41,9 +41,15 @@ two or more — depends on the printed format and the
 
 size of the typeface. Whether the printed page as a whole looks harmonious and is pleasant to read depends on the clarity of the typeface, its size, the length of the lines, the leading of the lines and the size of the margins. The format of the page and the size of the margins determine the size of the type area. The general aesthetic impression created depends on the quality of the proportions of the page format, the size of the type area, and the typography. The following examples illustrate the diversity of the problems with which the designer may be confronted. They vary from case to case. At the same time economic, social and cultural conditions are in a state of flux and exert a variable influence on advertising which constantly reflects the changing psychological and social
 
+<div class="book-spread">
+<div class="spread-text">
+
 processes. Just as every problem is novel and different from others, so the grid must be conceived afresh every time so as to meet requirements. This means that the designer must approach each new problem with an open mind and must seek to solve it by analysing it objectively. The difficulties of the task are due to the enormous differences in the demands made on the designer by the various assignments he receives. A small newspaper advertisement does not present the difficulties of designing, say, a daily paper with 10 and more columns, a great variety of subjects, and an additional advertising section. Such
 
 a task calls not only for designing talent but also organizing ability since the many constantly changing items of information have to be arranged in a logical order and their priorities reflected in appropriate typography.
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p051-01.webp&quot;)" alt="Fig. 1: Type area in a 1:2 relation to the paper area" loading="lazy" />
@@ -64,6 +70,9 @@ a task calls not only for designing talent but also organizing ability since the
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p051-04.webp&quot;)" alt="Fig. 4: Illustration (p. 51)" loading="lazy" />
   <figcaption>Fig. 4: Illustration (p. 51)</figcaption>
 </figure>
+
+</div>
+</div>
 
 Symmetrical and asymmetrical arrangement of the type area The examples of type areas are simply intended as suggestions and not as ready-made solutions. Each new job sets its own problems and leads to different conclusions. Example 1 shows a symmetrical type area on a double page with a wide back margin such as might be used for a book design. In voluminous books the pages become curved when the book is open. The wide back margins are intended to prevent the lines of text becoming difficult to read because of this convexity. The tails are notably deeper than the heads. The reason for this is one of aesthetic form: the type area
 
@@ -141,9 +150,15 @@ I A
 
 I
 
+<div class="book-spread">
+<div class="spread-text">
+
 I
 
 i i
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p055-01.webp&quot;)" alt="Fig. 5: Examples of type area design double page with 1 and 2 columns" loading="lazy" />
@@ -165,15 +180,24 @@ i i
   <figcaption>Fig. 8: Illustration (p. 55)</figcaption>
 </figure>
 
+</div>
+</div>
+
 size of the typeface depends on the width of the column.
 
 What kind of information is to be accommodated in the type area? Are the texts to have annotations or footnotes? Do the texts include pictures and captions?
 
 If illustrations are to be combined with the text, how many pictures are there all together?
 
+<div class="book-spread">
+<div class="spread-text">
+
 How many are to be large and how many small? Both factors, viz. the nature of the texts and the quantity and sizes of the illustrations, influence the design of the type area.
 
 A special narrow column can placed next to the text columns to accommodate annotations. Apart from these points, there are formal problems to be sorted out in designing the type area which are very far from simple: Should the type area make the maximum use of the printed page, i. e. leave only small margins? Or should the unprinted area of the margins be given a visual function? Should the type area be slight, leaving wide margins; or should it be wide but with reduced depth?
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/14-construction-of-the-type-area/fig-p056-01.webp&quot;)" alt="Fig. 9: Examples of type area design double page with 5 and 6 columns" loading="lazy" />
@@ -195,8 +219,10 @@ A special narrow column can placed next to the text columns to accommodate annot
   <figcaption>Fig. 12: Illustration (p. 56)</figcaption>
 </figure>
 
-Each job raises so many questions requiring individual solutions that they cannot possibly be dealt with in a satisfactory manner by a theory. In many instances, however, a type area clearly related mathematically to depth, width and Page area and incorporating the margins has proved its value in practical applications.
+</div>
+</div>
 
+Each job raises so many questions requiring individual solutions that they cannot possibly be dealt with in a satisfactory manner by a theory. In many instances, however, a type area clearly related mathematically to depth, width and Page area and incorporating the margins has proved its value in practical applications.
 <OriginalPagePreview
   lang="en"
   :pages="[

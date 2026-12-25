@@ -47,9 +47,15 @@ import { withBase } from 'vitepress'
 
 有时几个单元网格也可以合并成一个更大的单元网格。无论在什么情况下，网格的顶部与底部都必须与文本行对齐。
 
+<div class="book-spread">
+<div class="spread-text">
+
 当调整好文本行与单元网格之间的关系后，就必须确定版心（type area）与页面之间的关系是否符合设计的要求，并且还很美观。这样一来，就需要继续斟酌页边距的比例，即天头与地脚、订口与切口之间的关系是否合适，以及它们与版心的关系是否协调。
 
 如果结果并不令人满意，那么我们就需要再次从头开始调整。这个工作也许会花很多时间，但却非常值得，因为这样的调整将会影响到出版物的最终呈现。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p061-01.webp&quot;)" alt="图 1：网格示意图（第 61 页）" loading="lazy" />
@@ -91,6 +97,12 @@ import { withBase } from 'vitepress'
   <figcaption>图 8：步骤8：将文本行与单元网格对齐</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 图5/6右栏的区域是专为图片、图表或者照片等其他元素预留的。它们之间上下排列，为了避免它们互相交叠，可以用1个文本空行来间隔。图片之间也可以用1行或者更多行来间隔。如果说在划分单元网格时，上下两格单元网格之间通过1个空行
 
 来区分的话。那么在设置网格时，就需要考虑到这个作为间隔的空行。
@@ -98,6 +110,9 @@ import { withBase } from 'vitepress'
 在3格单元网格中，中间就需要2个空行。同理，在4格单元网格中，中间就需要3个空行。
 
 图7/8图7使用的是6格网格系统，并与26行的版心相匹配。在图8中，每个单元网格的顶线与底线都分别与文本行对产。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p063-01.webp&quot;)" alt="图 9：8格网格系统，用每幅图片之间的1个空行来放图注" loading="lazy" />
@@ -108,6 +123,12 @@ import { withBase } from 'vitepress'
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p063-02.webp&quot;)" alt="图 10：8格网格系统，用每幅图片之间的3个空行来放图注" loading="lazy" />
   <figcaption>图 10：8格网格系统，用每幅图片之间的3个空行来放图注</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 图9/10
 
@@ -125,6 +146,9 @@ import { withBase } from 'vitepress'
 
 如果图片网格与版心完全吻合话，那么图片的顶边与底边就可以与文本行始终保持对齐。也就是说无论是何种尺寸的图片，它们的顶边与
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p064-01.webp&quot;)" alt="图 11：53行的版心与18格网格系统进行匹配" loading="lazy" />
   <figcaption>图 11：53行的版心与18格网格系统进行匹配</figcaption>
@@ -135,6 +159,12 @@ import { withBase } from 'vitepress'
   <figcaption>图 12：18格网格系统</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 就像图片的高度需要调整一样，图片的宽度也需要与分栏的宽度相匹配。但必须注意的是，文本行的长度是根据正文字体的字号来决定，并且还要保证这是一个可以正常阅读长度。也就是说每行的长度至少需要7个英文单词组成。同时，文本行长度还能满足插图的排版需要。
 
 所以，在设置图片网格时，需要同时兼顾文本栏与图片的宽度。
@@ -143,10 +173,16 @@ import { withBase } from 'vitepress'
 
 图1/2图1中的文本栏与图2的18格网格系统进行匹配。文本采用了左端对齐的方式，右端形成自由的锯齿状轮廓。虽然整个文本行并没有撑满网格，但每个单词之间的间隔是相等的，只有很少的单词会因断行而被拆开。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p065-01.webp&quot;)" alt="图 13：53行的文本行与18格网格系统" loading="lazy" />
   <figcaption>图 13：53行的文本行与18格网格系统</figcaption>
 </figure>
+
+</div>
+</div>
 
 图3/4横向的网格线将文本栏分割为几个单元，并呈现了文本行是如何与网格对齐的。在网格系统中，图片的顶边应该与文本行中大写字母的顶端对齐，图片的底边应该与文本行中小写字母的降部线对齐。
 
@@ -164,9 +200,15 @@ Umfang lieBt Fuille von Druckerze er Sichtung gegenilbersieht, wird Irennung ver
 
 保留一个空行，这个空白的区域是用的大小相称。行距也有足够距离来
 
+<div class="book-spread">
+<div class="spread-text">
+
 来放置图注的。保证阅读的愉悦感。
 
 除此之外，版心不仅在版面中保持了足够的空间，而且版心周围不同
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p066-01.webp&quot;)" alt="图 14：7点、10点和20点的字体在网格中" loading="lazy" />
@@ -177,6 +219,12 @@ Umfang lieBt Fuille von Druckerze er Sichtung gegenilbersieht, wird Irennung ver
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p066-02.webp&quot;)" alt="图 15：网格示意图（第 66 页）" loading="lazy" />
   <figcaption>图 15：网格示意图（第 66 页）</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 图5在图例中，在前三栏中每栏的字号都不同，第四栏标示了前三栏字体的水平分隔线。第一栏字体的字号为7点、行距为8点，第二栏字体字号为10点、行距为12点，第三栏字体字号为20点、行距为24点。红色的横线将
 
@@ -198,6 +246,9 @@ Umfang lieBt Fuille von Druckerze er Sichtung gegenilbersieht, wird Irennung ver
 
 会直接碰触，而且这张图片的顶边与底边也将与文本行对齐，即在同一个色横线到第7根红色横线。无论是这三栏里的任何一栏，这张图片的顶边水平线上。与底边都能与文本行水平对齐。
 
+</div>
+<div class="spread-media multi-grid">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p067-01.webp&quot;)" alt="图 16：将版心划分为大小相等的单元网格" loading="lazy" />
   <figcaption>图 16：将版心划分为大小相等的单元网格</figcaption>
@@ -208,11 +259,20 @@ Umfang lieBt Fuille von Druckerze er Sichtung gegenilbersieht, wird Irennung ver
   <figcaption>图 17：将版心划分为9格网格系统和6格网格系统</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 图6/7 53行的版心可以划分为9格网格系统，每格中有5行，每格之间空一行。或者划分为6格网格系统，每格有8行，每格之间空一行。如上所述，单元网格之间的空行是为了间隔图片，并给图注或图标留有一定的空间。文本行的数量也决定了单元网格的数量。一个59行文本行的版心可以有5种划分方式：a.12格网格系统，每格有4行，每格之间空一行。b.10格网格系统，每格有5行，每格之间空一行。C.6格网格系统，每格有9行，每格之间空一行。
 
 d.5格网格系统，每格有11行，每格之间空一行。
 
 e. 4格网格系统，每格有14行，每格之间空一行。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p068-01.webp&quot;)" alt="图 18：36格网格系统的版心" loading="lazy" />
@@ -224,14 +284,29 @@ e. 4格网格系统，每格有14行，每格之间空一行。
   <figcaption>图 19：36格网格系统</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 图8在图1至图3中，采用了两栏的分栏方式。上图中的版心进一步将两栏平分成四栏。在这个网格系统中，既可以用两栏来设计，也可以用四栏来设计。
 
 图9红线标示的区域是图10至图13所使用的网格系统。在以下图例中，红色线框上方的空白区域是预留给标题文字的，页码被设置在第二栏文本起始的下方，并空两行。
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p069-01.webp&quot;)" alt="图 20：网格系统中两种字号的标题和正文" loading="lazy" />
   <figcaption>图 20：网格系统中两种字号的标题和正文</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 图10在这个版面的网格系统中有标题和两栏的正文。标题和正文之间的大量留白表示一种停顿，同时还强调标题的重要性。
 
@@ -255,11 +330,16 @@ Customer Support Effort
 
 H.J.CA合，有垂直的大图，也有宽幅的和长条的小图。这种组合足以为版面创造出一种充满活力的印象，并使文字和图片自身也显得非常生动。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/15-construction-of-the-grid/fig-p071-01.webp&quot;)" alt="图 21：网格示意图（第 71 页）" loading="lazy" />
   <figcaption>图 21：网格示意图（第 71 页）</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

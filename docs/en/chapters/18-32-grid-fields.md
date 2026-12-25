@@ -17,9 +17,15 @@ in his dealings with the printer. Dimensions for type areas and
 
 Compared with the type area picture grids with 32 fields.
 
+<div class="book-spread">
+<div class="spread-text">
+
 with 20 grids, the 32-field version Like the example with 20 fields,
 
 enormously extends the scope the picture grid with 32 fields for variations. should also be provided with exact dimensions. In this way the designer will avoid unclear points in his own work and also
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p088-01.webp&quot;)" alt="Fig. 1: Illustration (p. 88)" loading="lazy" />
@@ -30,6 +36,9 @@ enormously extends the scope the picture grid with 32 fields for variations. sho
   <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p089-01.webp&quot;)" alt="Fig. 2: Illustration (p. 89)" loading="lazy" />
   <figcaption>Fig. 2: Illustration (p. 89)</figcaption>
 </figure>
+
+</div>
+</div>
 
 Gestaltung U hd
 
@@ -91,15 +100,23 @@ Sketches for a grid with 32 fields In sketching a grid, care must be taken to en
 
 lines and how much of the area is type matter and how much picture. The designer can easily succumb to the temptation to indicate the type with excessively heavy and imprecise strokes of the pencil which give no intimation of the size of the letters and the width of the text columns. It needs concentration and sensitivity, and also a certain amount of practice, before the sketch begins to look like a precise original from which the printer can work. The sketches shown are 6.5 cm high in the original, i. e. only a few mm larger than the print.
 
+<div class="book-spread">
+<div class="spread-text">
+
 Sketches for a grid with 32 fields The sketches show only a few of the many possibilities of designing with a 32-field grid. Their purpose is to indicate how the sketches should be drawn So as to enable a picture to be formed of the final result. The more inaccurate the sketch, the more difficult it is to imagine what the finished printed work will look like. The more accurate the sketch, the easier it will be for the designer to test the tdea behind it for suitability. There are designers who can produce, even for posters, the tiniest sketches which nevertheless intimate quite clearly what the result will look like in print.
 
 eat Sketches of this kind can be readily enlarged to the original size and the necessary finishing touches put to them only at stage. A designer with no previous experience of the grid should study these pages closely and experiment for himself until he begins to grasp how the system works. Only then will be able to benefit from thinking in terms of the grid and mathematics.
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p096-01.webp&quot;)" alt="Fig. 3: Illustration (p. 96)" loading="lazy" />
   <figcaption>Fig. 3: Illustration (p. 96)</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="en"
   :pages="[

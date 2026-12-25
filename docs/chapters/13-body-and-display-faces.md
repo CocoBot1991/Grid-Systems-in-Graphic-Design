@@ -21,71 +21,48 @@ import { withBase } from 'vitepress'
 
 字重和字号上的清晰对比，可以让读者的阅读过程变得高效和简单。
 
-标题的若干种设置方式
+<div class="book-spread">
+<div class="spread-text">
 
-Form-und Flachenelemen
-
-Wer sich der Fulle von Druckerzeugnissen allerArt bei：notwendig eine strenge Trennung versuchen und dasI unterscheiden dabei nach Art und Anlage vor allem ZWE men dabei einmal zu dem Anteil derreinenTypographie Druckerzeugnissen, bei denen das rein Typographische ausgesprochen sekundarer Bedeutung ist. Die erstere！
-
-Erzeugnisse ihre Entste
-
-schlieBt fur uns Arbeiten, die in ihrerGesamtkonzeption sind, gleichviel ob diese Erzeugnisse ihre Entstehung Setzers verdanken, streng genommen also Arbeiten, di Form-und Flachenelementen, soweit sie als typographi：baut》werden konnen. Negativatzungen und menrtart zogen sein. Demgegeniber steht die zweite Gruppe，
-
-在图1中，标题位于页面的顶部，
-
-在图2中标题采用了与正文同样
-
-字号不同字重的粗体字。它被设置在井远离正文。标题的字号与正文字号相同。这种设置方式示意一段长文本
-
-正文的上方，与正文之间只空了一行即将开始。文本与标题之间被预留的
-
-的距离。空白区分开来，显得标题尤为突出和
-
-在图3中，标题采用了一个比正重要。这种方式的标题设计显得十分
-
-文字号略大的字体，并设置在页面的优雅、克制和自信。
+在图1中，标题位于页面的顶部，在图2中标题采用了与正文同样字号不同字重的粗体字。它被设置在井远离正文。标题的字号与正文字号相同。这种设置方式示意一段长文本正文的上方，与正文之间只空了一行即将开始。文本与标题之间被预留的的距离。空白区分开来，显得标题尤为突出和在图3中，标题采用了一个比正重要。这种方式的标题设计显得十分文字号略大的字体，并设置在页面的优雅、克制和自信。
 
 顶部。这种布局方式跟图1类似，但更强调了标题。
 
-Druckerzeugnisse
+</div>
+<div class="spread-media">
 
-Wer sich der Fulle von Druckerzeugnissen allerArt beie notwendig eine strenge Trennung versuchen und dasP unterscheiden dabei nach Art und Anlage vor allem zwe men dabei einmal zu dem Anteil derreinenTypographie Druckerzeugnissen, bei denen das rein Typographische ausgesprochen sekundarer Bedeutung ist. Die erstere（
+<figure class="book-figure">
+  <img :src="withBase(&quot;/images/figures/shared/13-body-and-display-faces/fig-p046-spec.webp&quot;)" alt="图：标题与正文的若干种搭配方式（图 1–4）（p.46）" loading="lazy" />
+  <figcaption>图：标题与正文的若干种搭配方式（图 1–4）（p.46）</figcaption>
+</figure>
 
-Art bei ein
+</div>
+</div>
 
-verloren hat,ja, daB der offenkundige Einbruch derfreie ausschlieBlich dem Setzer vorbehalten war, eine nicht stirmische Aufwartsentwicklung von Industrie und Wir die Auseinandersetzung um Absatzmarkte und Kauferg die die Einbeziehung immer neuer und phantasievollei wenn man xim Geschaft bleiben will》。Die aufgewende在图4中，标题采用了一个更大字号的字体。相对于上面的例子来说，正文和标题的对比更为突出。
+<div class="book-spread">
+<div class="spread-text">
 
-标题的若干种设置方式
+在图5中，标题位于正文的上方，图7使用了与图2同样的方法，但标题与正文之间没有留空行。字号与正文字体相同，标题与正文之间空了一行。
 
-Verwendung von Schmuc
-
-Gestaltung augenscheinlich die Hand des Gebrauchsgr Diese Arbeiten beziehen ihre Wirkungskraft aus dem scher Mittel, unter denen der typographische Anteil de die Funktion der unbedingt notwendigen Textwiederg techniken soll im Rahmen dieser Zeilen nicht beruhrt· stellen, daB derAnteil der reinen Typographie im Laufe（
-
-Bei dem in dieses Layouverloren hat, ja, daB der offenkundige Einbruch der freie ausschlieBlich dem Setzer vorbehalten war, eine nicht stirmische Aufwartsentwicklung von Industrie und Wir die Auseinandersetzung um Absatzmarkte und Kauferge die die Einbeziehung immer neuer und phantasievollet wenn man《im Geschaft bleiben will》，Die aufgewende
-
-Gestaltung und komm Gestaltung augenscheinlich die Hand des Gebrauchsgr Diese Arbeiten beziehen ihre Wirkungskraft aus dem scher Mittel, unter denen der typographische Anteil de die Funktion der unbedingt notwendigen Textwieders techniken soll im Rahmen dieser Zeilen nicht beriihrt stellen, daB derAnteil der reinenTypographie im Laufe（
-
-Setzers verdanken, streng Form-und Flachenelementen, soweit sie als typographi baut》werden kinnen. Negativatzungen und mehrfark zogen sein. Demgegeniber steht die zweite Gruppe，Gestaltung augenscheinlich die Hand des Gebrauchsgr Diese Arbeiten beziehen ihre Wirkungskraft aus dem scher Mittel, unter denen der typographische Anteil de
-
-在图5中，标题位于正文的上方，
-
-图7使用了与图2同样的方法，但
-
-标题与正文之间没有留空行。字号与正文字体相同，标题与正文之间空了一行。
-
-在图8中，一根横线划分了标题
-
-在图6中，标题采用了斜体字，
-
-和正文。文本属性的划分，以及下划这使它与正文之间能被很好地区别。
+在图8中，一根横线划分了标题在图6中，标题采用了斜体字，和正文。文本属性的划分，以及下划这使它与正文之间能被很好地区别。
 
 线的设置进一步强调了标题这一行的标题的字号与正文一样。但通常来重要性。说，斜体一般会应用于副标题。
+
+</div>
+<div class="spread-media multi-grid">
+
+<figure class="book-figure">
+  <img :src="withBase(&quot;/images/figures/shared/13-body-and-display-faces/fig-p047-spec.webp&quot;)" alt="图：标题与正文搭配方式续例（p.47）" loading="lazy" />
+  <figcaption>图：标题与正文搭配方式续例（p.47）</figcaption>
+</figure>
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/13-body-and-display-faces/fig-p048-01.webp&quot;)" alt="图 1：网格示意图（第 48 页）" loading="lazy" />
   <figcaption>图 1：网格示意图（第 48 页）</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

@@ -9,7 +9,13 @@ import { withBase } from 'vitepress'
 
 # The illustration in the grid system
 
+<div class="book-spread">
+<div class="spread-text">
+
 Illustrations, drawings, statistics, tables etc. are also adjusted to the grid fields in the same way as photographs. In the case of cut-out illustrations with rectangular boundaries it is a good idea to place them on the page so that the background corresponds to a grid field. It is often advisable to use a light halftone background so that the illustration retains its own vitality but is more definitely tied into the grid layout. In this context the size and shape of the illustration is not of importance. The integration of the illustration the grid pattern gives added emphasis to the designer's will to organize his work. If the printing is in colour, an area of solid tint can be used instead of a halftone background wherever possible.
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/20-illustration-in-the-grid/fig-p100-01.webp&quot;)" alt="Fig. 1: The cut-out illustration |Wer sich der Fille von Druckerzeugnissen jotwendig eine strenge Tren" loading="lazy" />
@@ -20,6 +26,9 @@ Illustrations, drawings, statistics, tables etc. are also adjusted to the grid f
   <img :src="withBase(&quot;/images/figures/shared/20-illustration-in-the-grid/fig-p100-02.webp&quot;)" alt="Fig. 2: The closed illustration fausschlieBlich dem Setz vperbehalten jstUrmische Aufwartsentwi klung" loading="lazy" />
   <figcaption>Fig. 2: The closed illustration fausschlieBlich dem Setz vperbehalten jstUrmische Aufwartsentwi klung</figcaption>
 </figure>
+
+</div>
+</div>
 
 ausgesprochen sekundar
 
@@ -56,7 +65,6 @@ Fig. 2. If the illustration has to be or colour, and along with it the
 given increased optical emphasis illustration, can become an
 
 it can be underlaid with an area orderly part of the overall design, of colour. Fig. 1. Illustrations within a closed geometrical form can, as a rule, be more readily fitted into the pattern of text in an aesthetically satisfying manner. The illustration is given the width of the text col-
-
 <OriginalPagePreview
   lang="en"
   :pages="[

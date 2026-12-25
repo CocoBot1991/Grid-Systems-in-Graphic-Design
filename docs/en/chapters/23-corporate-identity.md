@@ -49,14 +49,23 @@ see are those in which the cover has been designed independently of the inside p
 
 imagination has greater scope with regard to the use
 
+<div class="book-spread">
+<div class="spread-text">
+
 free forms and the number and selection of colours.
 
 Most designers favour this simpler method.
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p136-01.webp&quot;)" alt="Fig. 1: Grid for catalogues, brochures and leaflets 2 Double page out of a product range brochure" loading="lazy" />
   <figcaption>Fig. 1: Grid for catalogues, brochures and leaflets 2 Double page out of a product range brochure</figcaption>
 </figure>
+
+</div>
+</div>
 
 Leading companies have defined their corporate image in terms of its formal and colour aspects and recorded them in a design manual to which the staff responsible for such matters must refer. Before a grid can be devised for a corporate image, all the firm's documents to which the design is going to apply must be made available. If the firm wishes to have a new device or a word trademark devised, the role of such a device or mark must also be considered in the light of the corporate image to be designed.
 
@@ -70,9 +79,15 @@ Das Weisheupt-Programm
 
 Das Weishaupt-Programm
 
+<div class="book-spread">
+<div class="spread-text">
+
 Weishaupt-Oibrenner Typ W.
 
 the display faces with the titles on the following pages. Grid with 30 fields Typeface: display sans serif 4 colours Format: A 4, 29.7x21 cm
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p138-01.webp&quot;)" alt="Fig. 2: 15/16 2 double pages out of the company brochure" loading="lazy" />
@@ -83,6 +98,9 @@ the display faces with the titles on the following pages. Grid with 30 fields Ty
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p138-02.webp&quot;)" alt="Fig. 3: 7 Front and back page 7 of a Vorcompany brochure Broschiire 18 18 Delivery van with trademark and Lieferwagen livery colours Hausfarben" loading="lazy" />
   <figcaption>Fig. 3: 7 Front and back page 7 of a Vorcompany brochure Broschiire 18 18 Delivery van with trademark and Lieferwagen livery colours Hausfarben</figcaption>
 </figure>
+
+</div>
+</div>
 
 Yypen U-
 
@@ -106,15 +124,23 @@ Pemeaten
 
 mah
 
+<div class="book-spread">
+<div class="spread-text">
+
 7 Garni
 
 Eine Konzeption The photographs have been selected for both their aesthetic and material content and are printed in four colours.
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p140-01.webp&quot;)" alt="Fig. 4: Illustration (p. 140)" loading="lazy" />
   <figcaption>Fig. 4: Illustration (p. 140)</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="en"
   :pages="[

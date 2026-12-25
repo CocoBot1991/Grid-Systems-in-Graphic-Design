@@ -53,14 +53,23 @@ import { withBase } from 'vitepress'
 
 如果想要使设计达到整体统一，那么封面和内页就需使用相同的网格系统和字号。这里需要遵循的原则是，应从内页到封面由内向外发展出一种系统性的设计，才能对设计的整体统一起到重要的作用。
 
+<div class="book-spread">
+<div class="spread-text">
+
 因此，设计所用的网格系统除了能满足封面的视觉张力外，还能客观、有效地传达出书籍的内在。这是所有设计师都要面临的问题，即设计师如何在满足功能性的同时还能创造出美妙的视觉形式。
 
 然而，我们经常见到的设计多是将封面从正文中脱离出来，这似乎是意料之中的现象。因为脱离了正文的约束，封面的设计可以在形式、数量和用色上更加自由。大部分的设计师都会选择这种简单、直接的方法。
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p136-01.webp&quot;)" alt="图 1：1.图录、手册、宣传单的网格系统" loading="lazy" />
   <figcaption>图 1：1.图录、手册、宣传单的网格系统</figcaption>
 </figure>
+
+</div>
+</div>
 
 一些大型商业公司通常会使用一套标准统一的设计形式和色彩系统来诠释自己的企业形象，并把这些规范制作成VI手册供公司成员遵循和参考。在企业形象设计运用网格系统之前，必须要考虑到将来与公司相关所有文件和资料，以便网格系统可以适用于他们。
 
@@ -80,9 +89,15 @@ fshoaupk-Gasbr erper TP pen Gl und R
 
 Typ UG
 
+<div class="book-spread">
+<div class="spread-text">
+
 设、工厂重工等等。在内页中，左页的图片与右页展示的产品插图、标题对齐。
 
 30格网格系统字体：无衬线体四色印刷开本：A4, 29.7 x 21cm
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p138-01.webp&quot;)" alt="图 2：15/16.公司宣传手册的双版面" loading="lazy" />
@@ -93,6 +108,12 @@ Typ UG
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p138-02.webp&quot;)" alt="图 3：17.公司宣传手册的前后版面" loading="lazy" />
   <figcaption>图 3：17.公司宣传手册的前后版面</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 上图左侧其他与公司相关的宣传手册和宣传单的设计也采用了同样的网格系统。本页案例中的版面标题和前页案例的位置一样，也使用了相同的字体和字号。插图、正文和图注的编排方式也很统一。
 
@@ -108,11 +129,16 @@ Typ UG
 
 为了突出周年的喜庆气氛，所有图片和摄影作品全部都采用整页印刷，也就是把所有图片铺满页面，并超过裁切线的边缘。相应地，开本也从常规的A4尺寸（29.7 x 21cm）扩大到了30 x25.5cm。纪念册中所有的图片兼顾视觉美学的体验和产品信息的表现，所有图片均为四色印刷。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p140-01.webp&quot;)" alt="图 4：网格示意图（第 140 页）" loading="lazy" />
   <figcaption>图 4：网格示意图（第 140 页）</figcaption>
 </figure>
 
+</div>
+</div>
 <OriginalPagePreview
   lang="zh"
   :pages="[

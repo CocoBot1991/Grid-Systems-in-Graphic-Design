@@ -51,9 +51,15 @@ import { withBase } from 'vitepress'
 
 8.研究与相邻参展商的空间距离
 
+<div class="book-spread">
+<div class="spread-text">
+
 9. 研究展会场地的硬件设施：供水、电路连接以及地面
 
 特性等等展品所属公司的企业名称、标识、产品信息、服务条款等告知性文本、图片和色彩信息务必突出展示，一方面能够突出展品的重要性，另一方面便于观众能够清晰了解展品情况，不会误解、误读产品信息。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/24-three-dimensional-design/fig-p143-01.webp&quot;)" alt="图 1：网格示意图（第 143 页）" loading="lazy" />
@@ -70,12 +76,27 @@ import { withBase } from 'vitepress'
   <figcaption>图 3：三维空间内部6个面的网格划分：</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 如果把一个立方体的内部展开，设计师就能够更容易地规划这个空间的每个面。即使空间不是一个规则的六面体，上述方法依然能够帮助设计师“剖析“空间结构，并找到合理的网格系统。设计师先在展开的平面上尝试各种网格草图，直到找到合适的空间分隔方案。然后，他再利用这套网格系统来解决空间规划的问题。如果这套网格系统不能更好地呈现展览内容，设计师则需要继续尝试，直到找到一套符合空间结构的网格系统。如果想要找到一套最佳的网格设计方案，确实是一个非常不容易过程。尤其是这套方案可以在空间中解决各种问题。
+
+</div>
+<div class="spread-media">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/24-three-dimensional-design/fig-p145-01.webp&quot;)" alt="图 4：三维空间内部的网格划分：" loading="lazy" />
   <figcaption>图 4：三维空间内部的网格划分：</figcaption>
 </figure>
+
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 文本、插图、图表等可读取信息
 
@@ -85,12 +106,24 @@ import { withBase } from 'vitepress'
 
 所有形式元素的尺寸都应符合网格系统的规划。
 
+</div>
+<div class="spread-media">
+
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/24-three-dimensional-design/fig-p146-01.webp&quot;)" alt="图 5：将三维空间内部的6个面再平分成相" loading="lazy" />
   <figcaption>图 5：将三维空间内部的6个面再平分成相</figcaption>
 </figure>
 
+</div>
+</div>
+
+<div class="book-spread">
+<div class="spread-text">
+
 上图中的墙面、地板和天花板被划分成等大的单元。在展览的空间设计中，将大面积的空间分割成更小的单元是一种非常有效的方法。这样做不仅可以提前制作，还便于运输、安装和拆卸。这种等大的单元构建结构坚固，便于包装和储放，所以可以连续使用多年。在设计中唯一需要作出改动的就是不断变化的展品信息。
+
+</div>
+<div class="spread-media multi-grid">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/24-three-dimensional-design/fig-p147-01.webp&quot;)" alt="图 6：网格示意图（第 147 页）" loading="lazy" />
@@ -112,8 +145,10 @@ import { withBase } from 'vitepress'
   <figcaption>图 9：家具、文本和图片的关系</figcaption>
 </figure>
 
-这张透视图向我们展示了三维空间是如何借助网格来组织和表达各种平面和立体元素的。家具、顶灯、文字编排和插图在空间上的设置都与网格匹配。在地板上，还可以铺装与单元网格大小的瓷砖或地垫，或者用地毯铺满整个地板。单色的地板可以很好地衬托出其他形式的元素。
+</div>
+</div>
 
+这张透视图向我们展示了三维空间是如何借助网格来组织和表达各种平面和立体元素的。家具、顶灯、文字编排和插图在空间上的设置都与网格匹配。在地板上，还可以铺装与单元网格大小的瓷砖或地垫，或者用地毯铺满整个地板。单色的地板可以很好地衬托出其他形式的元素。
 <OriginalPagePreview
   lang="zh"
   :pages="[
