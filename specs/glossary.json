@@ -1,0 +1,25 @@
+{
+  "description": "《平面设计中的网格系统》中英专业术语统一对照表",
+  "terms": [
+    { "en": "grid system", "zh": "网格系统" },
+    { "en": "typographic grid", "zh": "编排设计中的网格" },
+    { "en": "type area", "zh": "版心" },
+    { "en": "grid field", "zh": "网格栏 / 网格单元" },
+    { "en": "column", "zh": "栏" },
+    { "en": "width of column", "zh": "栏宽" },
+    { "en": "leading", "zh": "行距" },
+    { "en": "margin proportions", "zh": "页边距比例" },
+    { "en": "head margin", "zh": "天头（上边距）" },
+    { "en": "foot margin", "zh": "地脚（下边距）" },
+    { "en": "inner margin / back margin", "zh": "订口（内边距）" },
+    { "en": "outer margin / fore-edge margin", "zh": "切口（外边距）" },
+    { "en": "folio / page number", "zh": "页码" },
+    { "en": "body face", "zh": "正文字体" },
+    { "en": "display face", "zh": "标题字体" },
+    { "en": "solid tint", "zh": "色块" },
+    { "en": "Didot point", "zh": "迪多点（Didot 点）" },
+    { "en": "cicero", "zh": "西塞罗（Cicero）" },
+    { "en": "corporate identity", "zh": "企业形象设计" },
+    { "en": "three-dimensional design", "zh": "三维空间设计" }
+  ]
+}

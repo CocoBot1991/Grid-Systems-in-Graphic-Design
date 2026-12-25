@@ -1,0 +1,95 @@
+{
+  "book": {
+    "title_zh": "平面设计中的网格系统",
+    "title_en": "Grid Systems in Graphic Design",
+    "subtitle_en": "A visual communication manual for graphic designers, typographers and three-dimensional designers",
+    "author_zh": "约瑟夫·米勒·布罗克曼",
+    "author_en": "Josef Müller-Brockmann",
+    "publisher": "Arthur Niggli Ltd. (1981)",
+    "total_book_pages": 176,
+    "pdf_offsets": {
+      "zh": 6,
+      "en": 4
+    }
+  },
+  "groups": [
+    {
+      "id": "part1",
+      "title_zh": "引言与设计哲学",
+      "title_en": "Introduction & Philosophy"
+    },
+    {
+      "id": "part2",
+      "title_zh": "字体与版面要素",
+      "title_en": "Typography & Page Elements"
+    },
+    {
+      "id": "part3",
+      "title_zh": "版心与网格结构",
+      "title_en": "Type Area & Grid Construction"
+    },
+    {
+      "id": "part4",
+      "title_zh": "8 / 20 / 32 格网格系统",
+      "title_en": "8, 20 & 32 Grid Fields"
+    },
+    {
+      "id": "part5",
+      "title_zh": "图像、色块与设计案例",
+      "title_en": "Visual Elements & Practical Examples"
+    },
+    {
+      "id": "part6",
+      "title_zh": "企业形象与三维空间",
+      "title_en": "Corporate Identity & 3D Design"
+    },
+    {
+      "id": "part7",
+      "title_zh": "秩序系统",
+      "title_en": "Systems of Order"
+    },
+    {
+      "id": "part8",
+      "title_zh": "后记与附录",
+      "title_en": "Appendix"
+    }
+  ],
+  "chapters": [
+    { "id": "01-foreword", "group": "part1", "title_zh": "前言", "title_en": "Foreword", "book_page_start": 7, "book_page_end": 8 },
+    { "id": "02-the-book", "group": "part1", "title_zh": "关于本书", "title_en": "The book", "book_page_start": 9, "book_page_end": 9 },
+    { "id": "03-grid-and-design-philosophy", "group": "part1", "title_zh": "网格与设计哲学", "title_en": "Grid and design philosophy", "book_page_start": 10, "book_page_end": 10 },
+    { "id": "04-the-typographic-grid", "group": "part1", "title_zh": "编排设计中的网格", "title_en": "The typographic grid", "book_page_start": 11, "book_page_end": 12 },
+    { "id": "05-purpose-of-the-grid", "group": "part1", "title_zh": "网格的目的是什么？", "title_en": "What is the purpose of the grid?", "book_page_start": 13, "book_page_end": 14 },
+
+    { "id": "06-sizes-of-paper", "group": "part2", "title_zh": "纸张的尺寸", "title_en": "Sizes of paper", "book_page_start": 15, "book_page_end": 16 },
+    { "id": "07-typographic-measuring-system", "group": "part2", "title_zh": "排版中的度量系统", "title_en": "The typographic measuring system", "book_page_start": 17, "book_page_end": 18 },
+    { "id": "08-typeface-alphabets", "group": "part2", "title_zh": "字体样式", "title_en": "Typeface alphabets", "book_page_start": 19, "book_page_end": 29 },
+    { "id": "09-width-of-column", "group": "part2", "title_zh": "栏的宽度", "title_en": "Width of column", "book_page_start": 30, "book_page_end": 33 },
+    { "id": "10-leading", "group": "part2", "title_zh": "行距", "title_en": "Leading", "book_page_start": 34, "book_page_end": 38 },
+    { "id": "11-margin-proportions", "group": "part2", "title_zh": "页边距", "title_en": "Margin proportions", "book_page_start": 39, "book_page_end": 41 },
+    { "id": "12-page-numbers", "group": "part2", "title_zh": "页码", "title_en": "Page numbers", "book_page_start": 42, "book_page_end": 44 },
+    { "id": "13-body-and-display-faces", "group": "part2", "title_zh": "正文与标题字体", "title_en": "Body and display faces", "book_page_start": 45, "book_page_end": 48 },
+
+    { "id": "14-construction-of-the-type-area", "group": "part3", "title_zh": "版心的结构", "title_en": "Construction of the type area", "book_page_start": 49, "book_page_end": 56 },
+    { "id": "15-construction-of-the-grid", "group": "part3", "title_zh": "网格的结构", "title_en": "Construction of the grid", "book_page_start": 57, "book_page_end": 71 },
+
+    { "id": "16-8-grid-fields", "group": "part4", "title_zh": "8 格网格系统中的文字与图片", "title_en": "Type and picture area with 8 grid fields", "book_page_start": 72, "book_page_end": 75 },
+    { "id": "17-20-grid-fields", "group": "part4", "title_zh": "20 格网格系统中的文字与图片", "title_en": "Type and picture area with 20 grid fields", "book_page_start": 76, "book_page_end": 86 },
+    { "id": "18-32-grid-fields", "group": "part4", "title_zh": "32 格网格系统中的文字与图片", "title_en": "Type and picture area with 32 grid fields", "book_page_start": 87, "book_page_end": 96 },
+
+    { "id": "19-photograph-in-the-grid", "group": "part5", "title_zh": "网格系统中的图片", "title_en": "The photograph in the grid system", "book_page_start": 97, "book_page_end": 98 },
+    { "id": "20-illustration-in-the-grid", "group": "part5", "title_zh": "网格系统中的插图", "title_en": "The illustration in the grid system", "book_page_start": 99, "book_page_end": 100 },
+    { "id": "21-solid-tint-in-the-grid", "group": "part5", "title_zh": "网格系统中的色块", "title_en": "Solid tint in the grid system", "book_page_start": 101, "book_page_end": 103 },
+    { "id": "22-practical-examples", "group": "part5", "title_zh": "设计案例", "title_en": "Practical examples", "book_page_start": 104, "book_page_end": 132 },
+
+    { "id": "23-corporate-identity", "group": "part6", "title_zh": "企业形象设计中的网格系统", "title_en": "The grid system in corporate identity", "book_page_start": 133, "book_page_end": 140 },
+    { "id": "24-three-dimensional-design", "group": "part6", "title_zh": "三维空间设计中的网格系统", "title_en": "The grid in three-dimensional design", "book_page_start": 141, "book_page_end": 148 },
+    { "id": "25-examples-of-exhibitions", "group": "part6", "title_zh": "展览空间设计实例", "title_en": "Examples of exhibitions", "book_page_start": 149, "book_page_end": 157 },
+
+    { "id": "26-systems-of-order", "group": "part7", "title_zh": "古代和现代的秩序系统", "title_en": "Systems of order in ancient and modern times", "book_page_start": 158, "book_page_end": 173 },
+
+    { "id": "27-concluding-remarks", "group": "part8", "title_zh": "后记", "title_en": "Concluding remarks", "book_page_start": 174, "book_page_end": 174 },
+    { "id": "28-bibliography", "group": "part8", "title_zh": "参考文献", "title_en": "Bibliography", "book_page_start": 175, "book_page_end": 175 },
+    { "id": "29-list-of-artists", "group": "part8", "title_zh": "艺术家列表", "title_en": "List of artists", "book_page_start": 176, "book_page_end": 176 }
+  ]
+}

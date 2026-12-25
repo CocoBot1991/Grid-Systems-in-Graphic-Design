@@ -1,0 +1,14 @@
+{
+  "name": "grid-systems-in-graphic-design",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《平面设计中的网格系统》/ Grid Systems in Graphic Design — VitePress 双语网页阅读版",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
