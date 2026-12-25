@@ -9,10 +9,10 @@ import { withBase } from 'vitepress'
 
 # Leading
 
+Leading calls for just as close attention as the width of the lines. For, like lines which are too long or too short, leading can also affect the type area and hence the readability of the text. Lines that are too narrowly set impair reading speed because the upper and lower line are both taken in by the eye at the same time. The eye cannot focus on excessively close lines so accurately that one line alone is read without the immediate surrounding area also entering the visual field. The eye is distracted, and the reader expends energy in the wrong place and tires more easily. The same also holds true in respect of lines that are too widely spaced. The reader has trouble in linking up with the next line, his uncertainty grows, and fatigue sets in earlier. Good leading can carry the eye optically from one line to the next, giving it confidence and stability, and enabling it to absorb and remember more easily what has been read. Where reading is smooth and easy, the meaning content of the words is grasped more clearly; they acquire more character and expression and etch themselves more sharply on the mind. Proper leading is one of the most important factors in obtaining a harmonious and functional type area which is aesthetically pleasing and will stand the test of time. Another point calling for attention concerns the type area containing 3,4 or more different type sizes. To ensure a regular and attractive typographic design the leads for the various type sizes must be adjusted to one another. The size of the leads determines the number of lines that can be accommodated on
+
 <div class="book-spread">
 <div class="spread-text">
-
-Leading calls for just as close attention as the width of the lines. For, like lines which are too long or too short, leading can also affect the type area and hence the readability of the text. Lines that are too narrowly set impair reading speed because the upper and lower line are both taken in by the eye at the same time. The eye cannot focus on excessively close lines so accurately that one line alone is read without the immediate surrounding area also entering the visual field. The eye is distracted, and the reader expends energy in the wrong place and tires more easily. The same also holds true in respect of lines that are too widely spaced. The reader has trouble in linking up with the next line, his uncertainty grows, and fatigue sets in earlier. Good leading can carry the eye optically from one line to the next, giving it confidence and stability, and enabling it to absorb and remember more easily what has been read. Where reading is smooth and easy, the meaning content of the words is grasped more clearly; they acquire more character and expression and etch themselves more sharply on the mind. Proper leading is one of the most important factors in obtaining a harmonious and functional type area which is aesthetically pleasing and will stand the test of time. Another point calling for attention concerns the type area containing 3,4 or more different type sizes. To ensure a regular and attractive typographic design the leads for the various type sizes must be adjusted to one another. The size of the leads determines the number of lines that can be accommodated on
 
 a printed page. The larger the leads, the smaller the number of lines that can be placed on a page.
 
@@ -41,6 +41,9 @@ a printed page. The larger the leads, the smaller the number of lines that can b
 
 </div>
 </div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 auch
 
@@ -92,9 +95,6 @@ clarity and restfulness. The sciously or unconsciously, set up
 
 is overtaxed and is incapable psychological barriers. Too open
 
-<div class="book-spread">
-<div class="spread-text">
-
 of reading the individual lines a pattern disrupts the cohesion
 
 without at the same time of the text, the lines appear iso "doubling", i. e. reading the lated and figure as independent
@@ -125,6 +125,9 @@ without at the same time of the text, the lines appear iso "doubling", i. e. rea
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 schatzt
 
 auslandischen Zeitungen einmal durch ihre diskr und auch durch die fiir die Ueberschriften und A
@@ -134,9 +137,6 @@ ceding and succeeding lines. The
 new paragraph can be distinconcentration required leads to
 
 guished optically by an empty fatigue.
-
-<div class="book-spread">
-<div class="spread-text">
 
 line preceding it, by indenting The problem of finding the
 

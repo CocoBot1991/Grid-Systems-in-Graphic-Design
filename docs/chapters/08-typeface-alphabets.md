@@ -35,7 +35,7 @@ import { withBase } from 'vitepress'
 
 <div class="spread-text">
 
-**Garamond（加拉蒙体）、48点，中等体（medium）。**
+Garamond（加拉蒙体）、48点，中等体（medium）。
 
 Garamond最早的版本是由刻字师克洛德·加拉蒙（Claude Garamond, 1480—1561）于1535年在巴黎设计和铸刻的。这是一个标准的古风字体，Garamond也是第一款在同时设计了斜体（italic）和罗马正体（Roman）的字体，后来由罗伯特·格朗容（Robert Granjon）和克里斯托夫·范戴克（Christoph Van Dyck）进一步改进了该款字体。但是它原本清晰、和谐的优点保留至今，目前它还可以应用于照排。Garamond有从6点到48点不同规格的字号，其中包括中等体、半粗体（semi-bold）和斜体。
 

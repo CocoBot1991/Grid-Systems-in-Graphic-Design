@@ -316,14 +316,35 @@ def apply_left_text_right_figure_layout(md_path: Path) -> bool:
                 figs.append(items[j][1])
                 j += 1
             if figs:
-                # 若文本很长（> 600 字）且前面有多段，将最后 1-2 段作为图文对照左栏，前面导论保持单栏阅读
-                paras = [p.strip() for p in re.split(r"\n\n+", content) if p.strip()]
+                # 优先按原书纯文字页 -> 图文页的逻辑分界标记 <!-- spread-break --> 切分，
+                # 彻底避免在句子中间或「图例标题与解说」之间盲切！
                 intro_paras = []
-                side_paras = paras
-                if len(paras) >= 3 and sum(len(p) for p in paras) > 550:
-                    # 保留最后 2 段（最多 ~380 字）与右侧图片对照
-                    side_paras = paras[-2:]
-                    intro_paras = paras[:-2]
+                side_paras = []
+                if "<!-- spread-break -->" in content:
+                    before_brk, after_brk = content.rsplit("<!-- spread-break -->", 1)
+                    intro_paras = [p.strip() for p in re.split(r"\n\n+", before_brk.replace("<!-- spread-break -->", "")) if p.strip()]
+                    side_paras = [p.strip() for p in re.split(r"\n\n+", after_brk) if p.strip()]
+                    if not side_paras and intro_paras:
+                        # 绝不把译者注单独拉进左文右图左栏
+                        if not re.match(r'^(?:>\s*)?\d+\.?\s*译者注', intro_paras[-1]):
+                            side_paras = [intro_paras.pop()]
+                else:
+                    paras = [p.strip() for p in re.split(r"\n\n+", content) if p.strip()]
+                    split_idx = 0
+                    if len(paras) >= 4 and sum(len(p) for p in paras) > 900:
+                        for cand in range(1, len(paras)):
+                            p_cur = paras[cand]
+                            p_prev = paras[cand - 1]
+                            if (
+                                re.match(r"^(?:图\s*\d|在图\s*\d|如图\s*\d|左页|右图|图表中|Fig\.|In\s+Fig\.|The\s+diagram)", p_cur)
+                                and re.search(r'[。！？…”」》.!?”"]$', p_prev)
+                                and len(p_prev) >= 30
+                            ):
+                                split_idx = cand
+                                break
+                    intro_paras = paras[:split_idx]
+                    side_paras = paras[split_idx:]
+
                 if intro_paras:
                     out_blocks.append("\n\n".join(intro_paras))
 
@@ -343,7 +364,9 @@ def apply_left_text_right_figure_layout(md_path: Path) -> bool:
                 out_blocks.append(spread_html)
                 i = j
             else:
-                out_blocks.append(content)
+                clean_content = re.sub(r"\n*<!-- spread-break -->\n*", "\n\n", content).strip()
+                if clean_content:
+                    out_blocks.append(clean_content)
                 i += 1
         else:
             # 连续独立图（无前置解说文字）

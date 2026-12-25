@@ -63,10 +63,10 @@ energy must be spent keeping the horizontal line in
 
 sight over a long distance. In the case of the too short line, the eye is compelled to change lines too often and this again wastes energy.
 
+The right width of column is essential for an even and
+
 <div class="book-spread">
 <div class="spread-text">
-
-The right width of column is essential for an even and
 
 pleasant rhythm of reading which enables the reader to relax and concentrate wholly on the content.
 
@@ -81,12 +81,12 @@ pleasant rhythm of reading which enables the reader to relax and concentrate who
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 i
 
 bjekten noch vorherrschend ist!
-
-<div class="book-spread">
-<div class="spread-text">
 
 To choose a width of column which makes the text pleasant to read is one of the most important typographic problems. The width of the column must be proportioned to the size of the type. Overlong columns are wearying to the eye and also have an adverse psychological effect. Overshort columns can also be disturbing because they interrupt the flow of reading and put the reader off by obliging the eye to change lines too rapidly. Lines which are too short or too long reduce the memorability of what is read because too much energy has to be expended. There is a rule which states that a column i
 

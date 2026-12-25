@@ -21,6 +21,10 @@ import { withBase } from 'vitepress'
 
 4.译者注：DIN一般指德意志标准化协会（Deutsches Institut fur Normung）及其制定的“德国工业标准”。纸张尺寸德国标准DIN 476后来成为国际标准ISO 216。中华人民共和国国家标准GB/T 148-1997《印刷、书写和绘图纸幅面尺寸》中A、B系列也等同采用了ISO 216标准。
 
+<div class="book-spread">
+
+<div class="spread-text">
+
 “DIN "标准A0-A10
 
 单张“全开纸“是每种尺寸的基本形式。将全开对折一次为“半张“或称为“对开”，即两张纸或4页；全开纸对折两次为“四开”，即四张纸或8页。
@@ -34,10 +38,6 @@ C型纸=917 x 1297mm
 A型纸是其他几种纸张型号的基础，B型纸是纸张未裁切的尺寸，C型纸是专为A型纸定制的信封尺寸。C型纸和D型纸也被称为附加纸张型号。
 
 A型纸印刷品可以放进用C型纸印刷的信封中。
-
-<div class="book-spread">
-
-<div class="spread-text">
 
 C型纸的信封可以放进用B型纸印刷的包装中。
 

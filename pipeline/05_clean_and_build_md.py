@@ -461,41 +461,61 @@ def compact_integer_ranges(values: Iterable[int]) -> str:
     return ", ".join(parts)
 
 
+def _is_incomplete_sentence(text: str, lang: str) -> bool:
+    t = text.strip()
+    if not t or len(t) < 6:
+        return False
+    if re.match(r"^(?:\d+\.?\s*译者注|图\s*\d|Fig\.|步骤\s*\d|开本|总页数)", t):
+        return False
+    if lang == "zh":
+        return not bool(re.search(r"[。！？…”」》：:]$", t))
+    return not bool(re.search(r'[.!?”"\':]$', t))
+
+
 def merge_page_blocks(
     pages: Sequence[dict[str, Any]], lang: str, warnings: list[str]
 ) -> list[dict[str, Any]]:
-    """按页序拼接跨页段落。
-
-    只合并相邻页边界上的 paragraph：上一页最后一段的
-    continues_to_next_page 为 true，或下一页第一段的
-    continues_from_prev_page 为 true（二者满足其一即可）。
-    """
+    """按页序拼接跨页段落，并在纯文字页切换到图文页时插入逻辑分界标记 <!-- spread-break -->。"""
     merged: list[dict[str, Any]] = []
-    for page in pages:
+    prev_page_has_fig = False
+    for idx, page in enumerate(pages):
         current = [dict(block) for block in page.get("blocks", []) if isinstance(block, dict)]
+        cur_page_has_fig = bool(page.get("figures"))
+
         if merged and current:
             previous = merged[-1]
             following = current[0]
             can_merge = previous.get("type") == "paragraph" and following.get("type") == "paragraph"
+            prev_txt = str(previous.get("text") or "").strip()
+            next_txt = str(following.get("text") or "").strip()
+            auto_stitch = (
+                can_merge
+                and _is_incomplete_sentence(prev_txt, lang)
+                and not re.match(r"^(?:\d+\.?\s*译者注|图\s*\d|Fig\.|步骤\s*\d|Garamond|Caslon|Baskerville|Bodoni|Clarendon|Berthold|Times|Helvetica|Univers)", next_txt)
+            )
             wants_merge = bool(
                 previous.get("continues_to_next_page") is True
                 or following.get("continues_from_prev_page") is True
+                or auto_stitch
             )
             if wants_merge and can_merge:
-                previous["text"] = join_text_fragments(
-                    str(previous.get("text") or ""),
-                    str(following.get("text") or ""),
-                    lang,
-                )
-                # 链条可以跨越 3 页及以上：继承下一页第一段自己的“续到后页”标记。
+                previous["text"] = join_text_fragments(prev_txt, next_txt, lang)
                 previous["continues_to_next_page"] = following.get("continues_to_next_page") is True
                 current = current[1:]
-            elif wants_merge:
+            elif (
+                previous.get("continues_to_next_page") is True
+                or following.get("continues_from_prev_page") is True
+            ):
                 warnings.append(
                     f"p{page['book_page']:03d}：检测到跨页续接标记，但页边界不是两个 "
                     "paragraph，未自动拼接，请人工核对。"
                 )
+
+        if idx > 0 and (not prev_page_has_fig) and cur_page_has_fig and current:
+            merged.append({"type": "spread_break"})
+
         merged.extend(current)
+        prev_page_has_fig = cur_page_has_fig
     return merged
 
 
@@ -972,6 +992,10 @@ def render_blocks(
     for block in blocks:
         block_type = str(block.get("type") or "paragraph").strip().lower()
         text = str(block.get("text") or "").strip()
+
+        if block_type == "spread_break":
+            pieces.append("<!-- spread-break -->")
+            continue
 
         if block_type == "figure_ref":
             figure_id = str(block.get("figure_id") or "").strip()

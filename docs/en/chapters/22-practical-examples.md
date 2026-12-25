@@ -11,10 +11,10 @@ import { withBase } from 'vitepress'
 
 The examples taken from practice show how useful the grid system is and how widely it can be
 
+applied. However, they cannot give anything more than an incomplete view of the great diversity of subjects which has been presented in a practical and
+
 <div class="book-spread">
 <div class="spread-text">
-
-applied. However, they cannot give anything more than an incomplete view of the great diversity of subjects which has been presented in a practical and
 
 aesthetically pleasing manner by means of the grid system. Nor can they convey an adequate notion of the worldwide scale on which the grid system is employed. We know of excellent work being done outside Europe, for example, in North and South America, Canada, Japan and Australia. Unfortunately there are not many schools of design and academies which are able to instruct their students in the precise ways and means in which the grid is applied. This is due in part to a lack of interest on the part of the teachers, to their ignorance, and also to the still, regrettably, widespread misconception that the use of the grid places too great a restriction on creative possibilities. The examples reproduced here will, we hope, prove the contrary.
 
@@ -105,10 +105,10 @@ The book is based on a 12-part grid. Text and pictures are matched, the lines be
 </div>
 </div>
 
-The catalogue for the Canadian "Heywood Industrial Estate" is designed with a 12-part grid. Geographical plates alternate with pages of text and pictures. All the illustrations are in colour. The type matter is set in two type sizes. The vertical lines on the right beside the 12-part grid indicate the increasing width of the following pages. The distance between the grid fields is comparatively small. Unless the pictures are very carefully matched, there is a risk that the visual forms of one picture will have a disturbing effect on its neighbour.
-
 <div class="book-spread">
 <div class="spread-text">
+
+The catalogue for the Canadian "Heywood Industrial Estate" is designed with a 12-part grid. Geographical plates alternate with pages of text and pictures. All the illustrations are in colour. The type matter is set in two type sizes. The vertical lines on the right beside the 12-part grid indicate the increasing width of the following pages. The distance between the grid fields is comparatively small. Unless the pictures are very carefully matched, there is a risk that the visual forms of one picture will have a disturbing effect on its neighbour.
 
 Format:
 
@@ -172,6 +172,9 @@ The "musica viva" poster is built up on a grid 4%/2 fields wide and 4 fields dee
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 Center, Nou
 
 Devetopumital Center
@@ -197,9 +200,6 @@ The illustrations are black and of 15 fields. In special cases the
 white. central row of fields is sub-
 
 The format is 25X21 cm, upright divided.
-
-<div class="book-spread">
-<div class="spread-text">
 
 Number
 
@@ -304,6 +304,9 @@ This example is a special number: Aesthetics of Mathematics, November 1976, Asah
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 Rik
 
 —teenae4, This art magazine "bijutsu techo"' represents another attempt to arrange text and illustrations with the aid of a grid. The designer aligns the picture elements with the lines of characters. The three text columns are notable for wide interspaces. The page number and the indication of the subject at the bottom of the Page are clearly set apart from the text and picture section. The illustrations are mostly in black and white, some are in two or four colours. Format: 2114.6 cm, upright Number of pages: 366 SersRa
@@ -311,9 +314,6 @@ Rik
 a 2 og a rs fis 8 Sea fhe
 
 SoHtacee
-
-<div class="book-spread">
-<div class="spread-text">
 
 The example on the right shows a double page of a Japanese book. The page consists of 16 vertically arranged lines, each 43 characters. Each character sketched as a linear square. anese characters, like Chinese, are built up on a square base. The traditional Japanese book page is read from top to bottom, for which reason the lines are widely spaced whereas the grams, placed one below the other, are moved up close together.
 
@@ -583,10 +583,10 @@ The illustrations are black and white and coloured. Format 30 x30 cm Number of p
 </div>
 </div>
 
-TES ee
-
 <div class="book-spread">
 <div class="spread-text">
+
+TES ee
 
 oaae The magazine "CCA Today' requires a grid with 65 fields for the many functions it has to discharge. Large pictures alternate with those of diminutive size. Three type sizes, in medium and semi-bold, are used for the titles, text and captions. The titles are printed in black or blue, depending on their importance. The pictures and lines of text align where the pictures are accurately trimmed. In general, periodicals need a fine-meshed grid. The contents of the text and pictures are constantly changing and call for a high degree of flexibility on the Part of the designer.
 

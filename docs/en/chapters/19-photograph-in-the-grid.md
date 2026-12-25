@@ -31,10 +31,10 @@ that conforms to the grid. Or alternatively he can, for
 
 example, make a metal construction corresponding to
 
+the grid and place the objects in it to photograph so
+
 <div class="book-spread">
 <div class="spread-text">
-
-the grid and place the objects in it to photograph so
 
 that both the objects and the grid are taken. Both these methods have been used with success. The work, however, is difficult and time-consuming but the final effect rewards the effort involved.
 

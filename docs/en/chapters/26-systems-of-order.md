@@ -17,10 +17,10 @@ the flute. The Greeks also discovered the Proportions of the Golden Section and 
 
 proportions of the human figure. It was on these that architects, painters and sculptors based their work. The artists of the Renaissance found the basis for their compositions in measure and proportion. Durer spent his time in Italy studying the mathematically conceived works of contemporary artists and returned to Germany with the knowledge he had acquired. Philosophers, architects and artists, from
 
+Pythagoras, Vitruvius, Villard de Honnecourt, Diirer and others down to Le Corbusier have left behind doctrines of
+
 <div class="book-spread">
 <div class="spread-text">
-
-Pythagoras, Vitruvius, Villard de Honnecourt, Diirer and others down to Le Corbusier have left behind doctrines of
 
 proportion which give us a fascinating insight into the mathematical thought of their time. The illustrations on the following pages compare and contrast historical and contemporary examples in an attempt to show the timeless and potent influence exerted by mathematical forms of order.
 
@@ -157,10 +157,10 @@ on the other hand, the traveller,
 
 wherever he may be, is always
 
+to find the same signs. This
+
 <div class="book-spread">
 <div class="spread-text">
-
-to find the same signs. This
 
 reduces the risk of misunderstandings.
 
@@ -180,10 +180,10 @@ reduces the risk of misunderstandings.
 </div>
 </div>
 
-Typography
-
 <div class="book-spread">
 <div class="spread-text">
+
+Typography
 
 om nabiraé muon
 
@@ -226,6 +226,9 @@ Music Music and the arts are the sisters of mathematics. Like every art, music i
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 Ornament in building
 
 Ornament in building can be
@@ -247,9 +250,6 @@ conception the proportions of same material as the building
 the building by assimilating them and is of a colour which
 
 and interpreting and varying does not otherwise figure in its
-
-<div class="book-spread">
-<div class="spread-text">
 
 them in conformity with the logic architecture.
 

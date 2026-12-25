@@ -49,10 +49,10 @@ see are those in which the cover has been designed independently of the inside p
 
 imagination has greater scope with regard to the use
 
+free forms and the number and selection of colours.
+
 <div class="book-spread">
 <div class="spread-text">
-
-free forms and the number and selection of colours.
 
 Most designers favour this simpler method.
 
@@ -79,10 +79,10 @@ Das Weisheupt-Programm
 
 Das Weishaupt-Programm
 
+Weishaupt-Oibrenner Typ W.
+
 <div class="book-spread">
 <div class="spread-text">
-
-Weishaupt-Oibrenner Typ W.
 
 the display faces with the titles on the following pages. Grid with 30 fields Typeface: display sans serif 4 colours Format: A 4, 29.7x21 cm
 
@@ -124,10 +124,10 @@ Pemeaten
 
 mah
 
+7 Garni
+
 <div class="book-spread">
 <div class="spread-text">
-
-7 Garni
 
 Eine Konzeption The photographs have been selected for both their aesthetic and material content and are printed in four colours.
 

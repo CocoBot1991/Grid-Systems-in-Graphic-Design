@@ -25,14 +25,14 @@ With the construction of the Crystal Palace in London (1851) exhibition architec
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 is taken This example, which from practice, shows how the designer makes
 
 a true-to-scale model of the exhibition space so as to be able to present an
 
 might idea of how an exhibition
-
-<div class="book-spread">
-<div class="spread-text">
 
 His next step will be arranged. be to introduce the objects,
 
@@ -127,10 +127,10 @@ of the stand are also based on the grid division.
 
 ris
 
+der
+
 <div class="book-spread">
 <div class="spread-text">
-
-der
 
 der der Die
 
@@ -166,10 +166,10 @@ Because itis an accurate drawing to scale Fig. 6 gives a very good idea of what 
 </div>
 </div>
 
-Like the preceding examples, this exhibition was designed with a simple grid and the use of prefabricated elements of identical size. The exhibition was built into 6 railway carriages and shown in various towns as an itinerant exhibition. The narrowness of the carriages made it necessary for the themes to be placed in the upper half of the panels. Visitors were thus enabled to move along the narrow corridors without having to bend, The space available for the graphic items was divided into small grid units. So as to look lighter and more elegant the panels were raised from the floor and screwed to a wall construction.
-
 <div class="book-spread">
 <div class="spread-text">
+
+Like the preceding examples, this exhibition was designed with a simple grid and the use of prefabricated elements of identical size. The exhibition was built into 6 railway carriages and shown in various towns as an itinerant exhibition. The narrowness of the carriages made it necessary for the themes to be placed in the upper half of the panels. Visitors were thus enabled to move along the narrow corridors without having to bend, The space available for the graphic items was divided into small grid units. So as to look lighter and more elegant the panels were raised from the floor and screwed to a wall construction.
 
 Die zur die
 

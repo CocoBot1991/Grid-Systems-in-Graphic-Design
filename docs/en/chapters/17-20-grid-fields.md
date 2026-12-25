@@ -53,10 +53,10 @@ Compared with the type area picture grids with 20 fields
 
 with 8 grids, the 20-field version Like the example with
 
+8 fields,
+
 <div class="book-spread">
 <div class="spread-text">
-
-8 fields,
 
 enormously extends the scope the picture grid with 20 fields for variations. should also be provided with exact dimensions. In this way the designer will avoid unclear
 
@@ -102,10 +102,10 @@ a
 
 'on the nature of the job, it will be seen what a wealth of different design possibilities exists.
 
+Many outstanding achievements in visual communication are to simplicity, to the reduction of graphic resources to their bare essentials. In summary it may be said that the designer who is aware of possibilities of variation and combination afforded by this system can be assured of richly varied and satisfying work in his profession.
+
 <div class="book-spread">
 <div class="spread-text">
-
-Many outstanding achievements in visual communication are to simplicity, to the reduction of graphic resources to their bare essentials. In summary it may be said that the designer who is aware of possibilities of variation and combination afforded by this system can be assured of richly varied and satisfying work in his profession.
 
 Examples of layouts with oblong pictures of 4 different sizes Grid diagram 1 shows the grid fields used in examples 2-7. Here square and oblong picture formats are used to occupy the whole width of the page. This creates an impression of generosity in the application of graphic resources. Needless to say, whether or not this solution can be employed depends on the nature of the problem to be solved. No less crucial is the formal quality of the pictures and the text. The organization of the picture area with the aid of the grid is nothing more than a good instrument which, in most instances, proves to be of service.
 
@@ -119,6 +119,9 @@ Examples of layouts with oblong pictures of 4 different sizes Grid diagram 1 sho
 
 </div>
 </div>
+
+<div class="book-spread">
+<div class="spread-text">
 
 Fitichenelementen, soweit sie
 
@@ -155,9 +158,6 @@ formats for the illustrations and the illustration in the left column
 texts in conjunction with a is an element of design in the
 
 of typefaces of all sizes and composition.
-
-<div class="book-spread">
-<div class="spread-text">
 
 weights, both roman and italic,
 

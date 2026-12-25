@@ -21,17 +21,11 @@ import { withBase } from 'vitepress'
 
 图88页和89页
 
-<div class="book-spread">
-
-<div class="spread-text">
-
 左页标明了在32格网格系统中版心与图片网格的具体尺寸。与20格网格系统一样，32格网格系统也需要精确的尺寸。这样才能让设计师在设计时和在与印刷厂沟通时避免不明确的地方。与20格网格系统相比，32格网格系统极大地扩展了版面的变化。
 
-12.译者注：本页左栏保留了此书英文版第87页的英文标题、正文和图注，用来对应文中提到的字号和行距，以及与32格网格系统的关系。
+> **12.译者注：本页左栏保留了此书英文版第87页的英文标题、正文和图注，用来对应文中提到的字号和行距，以及与32格网格系统的关系。**
 
-</div>
-
-<div class="spread-media multi-grid">
+<div class="figure-gallery">
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p088-01.webp&quot;)" alt="图 1：网格示意图（第 88 页）" loading="lazy" />
@@ -53,7 +47,6 @@ import { withBase } from 'vitepress'
   <figcaption>图：32 格网格系统整页图文排印示范（二）（p.91）</figcaption>
 </figure>
 
-</div>
 
 </div>
 

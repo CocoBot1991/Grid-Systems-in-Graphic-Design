@@ -27,10 +27,10 @@ in points in the English-American If the printer is to produce
 
 system) whereas, if film-setting accurate work he must have
 
+is the method chosen, the exact dimensions for the type
+
 <div class="book-spread">
 <div class="spread-text">
-
-is the method chosen, the exact dimensions for the type
 
 measurements can be given area and the picture grid. Where inom. traditional printing processes
 

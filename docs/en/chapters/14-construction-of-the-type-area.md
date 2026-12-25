@@ -41,10 +41,10 @@ two or more — depends on the printed format and the
 
 size of the typeface. Whether the printed page as a whole looks harmonious and is pleasant to read depends on the clarity of the typeface, its size, the length of the lines, the leading of the lines and the size of the margins. The format of the page and the size of the margins determine the size of the type area. The general aesthetic impression created depends on the quality of the proportions of the page format, the size of the type area, and the typography. The following examples illustrate the diversity of the problems with which the designer may be confronted. They vary from case to case. At the same time economic, social and cultural conditions are in a state of flux and exert a variable influence on advertising which constantly reflects the changing psychological and social
 
+processes. Just as every problem is novel and different from others, so the grid must be conceived afresh every time so as to meet requirements. This means that the designer must approach each new problem with an open mind and must seek to solve it by analysing it objectively. The difficulties of the task are due to the enormous differences in the demands made on the designer by the various assignments he receives. A small newspaper advertisement does not present the difficulties of designing, say, a daily paper with 10 and more columns, a great variety of subjects, and an additional advertising section. Such
+
 <div class="book-spread">
 <div class="spread-text">
-
-processes. Just as every problem is novel and different from others, so the grid must be conceived afresh every time so as to meet requirements. This means that the designer must approach each new problem with an open mind and must seek to solve it by analysing it objectively. The difficulties of the task are due to the enormous differences in the demands made on the designer by the various assignments he receives. A small newspaper advertisement does not present the difficulties of designing, say, a daily paper with 10 and more columns, a great variety of subjects, and an additional advertising section. Such
 
 a task calls not only for designing talent but also organizing ability since the many constantly changing items of information have to be arranged in a logical order and their priorities reflected in appropriate typography.
 
@@ -150,10 +150,10 @@ I A
 
 I
 
+I
+
 <div class="book-spread">
 <div class="spread-text">
-
-I
 
 i i
 
@@ -183,14 +183,14 @@ i i
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 size of the typeface depends on the width of the column.
 
 What kind of information is to be accommodated in the type area? Are the texts to have annotations or footnotes? Do the texts include pictures and captions?
 
 If illustrations are to be combined with the text, how many pictures are there all together?
-
-<div class="book-spread">
-<div class="spread-text">
 
 How many are to be large and how many small? Both factors, viz. the nature of the texts and the quantity and sizes of the illustrations, influence the design of the type area.
 

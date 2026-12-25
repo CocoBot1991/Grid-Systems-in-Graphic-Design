@@ -17,10 +17,10 @@ the number of items of information in text and pictures which have to be placed,
 
 the size and number of products to be presented,
 
+the furniture required in the room: tables, chairs, shelf units, display walls, light fittings etc. In the case of exhibitions, information presented in texts and pictures is as a rule reduced to the minimum. Large and easily legible notices and pictures, clear organization of the products, sparingly used subjectrelated colour and functional architectural conception can, with the aid of a systematic grid arrangement, make it easier for the visitor to grasp what is on show and be persuaded of its merits. In arranging texts and pictures one point to remember is the eye level at which the visitor views them. A height of 170 cm can be taken as an average. Texts or pictures placed too high tire the visitor because they force him to hold up his head too much; pictures and texts placed too low are equally fatiguing. A slightly downward angle of the head imposes the smallest strain on the muscles. In planning the grid for a three-dimensional design the process is basically the same for a two-dimensional grid. Certain additional problems are raised by the material, lighting and circulation of the visitors.
+
 <div class="book-spread">
 <div class="spread-text">
-
-the furniture required in the room: tables, chairs, shelf units, display walls, light fittings etc. In the case of exhibitions, information presented in texts and pictures is as a rule reduced to the minimum. Large and easily legible notices and pictures, clear organization of the products, sparingly used subjectrelated colour and functional architectural conception can, with the aid of a systematic grid arrangement, make it easier for the visitor to grasp what is on show and be persuaded of its merits. In arranging texts and pictures one point to remember is the eye level at which the visitor views them. A height of 170 cm can be taken as an average. Texts or pictures placed too high tire the visitor because they force him to hold up his head too much; pictures and texts placed too low are equally fatiguing. A slightly downward angle of the head imposes the smallest strain on the muscles. In planning the grid for a three-dimensional design the process is basically the same for a two-dimensional grid. Certain additional problems are raised by the material, lighting and circulation of the visitors.
 
 Systematic organization of the plan and elevations enable the best possible use to be made of the exhibition area for the presentation of the products or the theme. Here again success depends upon the designer fulfilling the requisite conditions: Study of the problem, study of the spatial dimensions of the exhibition area, study of the environment and the factors which may exert any kind of influence on the impact made by the exhibition, study of visitor habits when inspecting an exhibition with the usual surfeit of visual sensations, study of visitor routes and walking directions, study of lighting conditions, study of the maximum distances at which texts can still be read, study of the distance from the neighbouring exhibitors, study of technical problems: water, electric connections, soil characteristics of the exhibition site. The name of the firm, emblem, product, service, etc., like informative texts, pictures, and colour, must be high-lighted in a way that is clear and unmistakable and suited to the importance of the item.
 
@@ -74,6 +74,9 @@ The quest for a suitable grid can be a very laborious process particularly when 
 </div>
 </div>
 
+<div class="book-spread">
+<div class="spread-text">
+
 30cm
 
 *78em
@@ -119,9 +122,6 @@ close
 are to be read at which
 
 be placed too range should not holding the head high since and one etc.
-
-<div class="book-spread">
-<div class="spread-text">
 
 tilted upward can fatiguing.
 
