@@ -252,8 +252,6 @@ The uniformity of the design enables the series to make a greater and more lasti
   <figcaption>Fig. 29: Brochure &quot;Graphic Design by Rolf Harder and Ernst Roch&quot;</figcaption>
 </figure>
 
-{ode for Td
-
 Advertising brochure for a graphic design studio. The, pictures and captions are fitted into a grid with 20 fields. The introductory text on the first few pages is set in two columns. The pictures vary from 1 to 16 grid fields in size. The illustrations are some in colour and some in black and white. Format: 26.7 21 cm, upright Offset printing Number of pages: 52 Comoe eee abs, fit ime ah
 
 <figure class="book-figure">

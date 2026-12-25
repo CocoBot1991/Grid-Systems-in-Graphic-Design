@@ -83,8 +83,6 @@ koh rion ins Mraut oder:
 
 [Zoi in Rom sagt: Scribimul
 
-ynachte. So ein gedankenie}
-
 Ts die Abderiten besohiat
 
 ImuBte ir Theater notfoigh
@@ -120,8 +118,6 @@ um Verdienst angerechnel
 30 machte Tagodien, wer Al
 
 trolzende Penoden aulzut]
-
-in Gesellschalten oder Wo}
 
 lachsicht gegen die Natio
 
@@ -219,19 +215,11 @@ Sor Drucktachniken ei hundige Einbruch der freien Graphik in ine Domine
 
 ache aa
 
-unter don hier {st mod schon
-
-{ersuchungon in don USA, Wor sich der Fale von Di
-
 kingskrat sus dem Uberiegenen Einaatefler graohi dex Bauctachaiten Kendle Enbch es
 
 i ey tan Grapik
 
-{chine
-
 inne Aingn watgehond zum Schmuck dor Wande
-
-{ieee ght
 
 Es dalle ing
 
@@ -358,8 +346,6 @@ Pruckrraugrisan,
 Betzers verdanken,
 
 pate warden Kennan:
-
-estaltung augonsehein}ch
 
 tirmische
 

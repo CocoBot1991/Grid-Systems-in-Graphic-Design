@@ -85,7 +85,7 @@ should be such as mined
 
 system.
 
-the grid {nto illustrations, tables Texts,
+the grid into illustrations, tables Texts,
 
 close
 

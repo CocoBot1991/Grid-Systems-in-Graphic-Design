@@ -27,8 +27,8 @@ enormously extends the scope the picture grid with 32 fields for variations. sho
 </figure>
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p089-01.webp&quot;)" alt="Fig. 2: er sich der Fille von jotwendig eine strenge" loading="lazy" />
-  <figcaption>Fig. 2: er sich der Fille von jotwendig eine strenge</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/18-32-grid-fields/fig-p089-01.webp&quot;)" alt="Fig. 2: Illustration (p. 89)" loading="lazy" />
+  <figcaption>Fig. 2: Illustration (p. 89)</figcaption>
 </figure>
 
 Gestaltung U hd
@@ -92,10 +92,6 @@ Sketches for a grid with 32 fields In sketching a grid, care must be taken to en
 lines and how much of the area is type matter and how much picture. The designer can easily succumb to the temptation to indicate the type with excessively heavy and imprecise strokes of the pencil which give no intimation of the size of the letters and the width of the text columns. It needs concentration and sensitivity, and also a certain amount of practice, before the sketch begins to look like a precise original from which the printer can work. The sketches shown are 6.5 cm high in the original, i. e. only a few mm larger than the print.
 
 Sketches for a grid with 32 fields The sketches show only a few of the many possibilities of designing with a 32-field grid. Their purpose is to indicate how the sketches should be drawn So as to enable a picture to be formed of the final result. The more inaccurate the sketch, the more difficult it is to imagine what the finished printed work will look like. The more accurate the sketch, the easier it will be for the designer to test the tdea behind it for suitability. There are designers who can produce, even for posters, the tiniest sketches which nevertheless intimate quite clearly what the result will look like in print.
-
-Ss >
-
-——>
 
 eat Sketches of this kind can be readily enlarged to the original size and the necessary finishing touches put to them only at stage. A designer with no previous experience of the grid should study these pages closely and experiment for himself until he begins to grasp how the system works. Only then will be able to benefit from thinking in terms of the grid and mathematics.
 
