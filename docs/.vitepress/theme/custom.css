@@ -1,60 +1,61 @@
-/* 1. 大幅收窄阅读页右侧留白：解除 VitePress 默认窄容器限制，让正文区充分利用右侧空间 */
+/* 1. 黄金比例阅读版式：正文宽度取视口宽度的 61.8%（限制在 720px~880px 舒适行宽区间），并在阅读区内居中平衡左右页边距 */
 :root {
   --vp-layout-max-width: 100%;
 }
 
 @media (min-width: 960px) {
   .VPDoc {
-    padding: 32px 32px 0 32px !important;
+    padding: 36px 32px 0 32px !important;
   }
 
   .VPDoc .container {
     max-width: 100% !important;
     width: 100% !important;
-    margin: 0 !important;
-    justify-content: flex-start !important;
+    margin: 0 auto !important;
+    justify-content: center !important;
   }
 
   .VPDoc .content {
-    max-width: 100% !important;
     width: 100% !important;
-    padding: 0 24px 96px 16px !important;
+    max-width: clamp(720px, 61.8vw, 880px) !important;
+    margin: 0 auto !important;
+    padding: 0 24px 96px 24px !important;
   }
 
   .VPDoc .content-container {
-    max-width: none !important;
+    max-width: 100% !important;
     width: 100% !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
   }
 
-  /* 本页无二级/三级小节目录时，彻底移除右侧 aside 占位列 */
+  /* 本页无二级/三级小节目录时，彻底移除右侧 aside 占位列，避免右侧出现大块空洞 */
   .VPDoc .aside:not(:has(.outline-link)) {
     display: none !important;
   }
 
-  /* 有本页目录时也收紧右侧栏宽度 */
+  /* 有本页目录时，右侧目录栏收紧至 200px */
   .VPDoc .aside {
     max-width: 200px !important;
-    padding-left: 20px !important;
+    padding-left: 24px !important;
   }
 }
 
-/* 2. 瑞士国际主义平面设计风格微调：强化图例边界、控制纵向比例与图注可读性 */
+/* 2. 瑞士国际主义平面设计风格微调：图例宽度按黄金比例（约正文的 61.8%~72%）居中呈现 */
 .vp-doc figure.book-figure {
-  margin: 1.75rem auto;
+  margin: 1.85rem auto;
   padding: 0.85rem 1rem;
   border: 1px solid var(--vp-c-divider);
   border-radius: 6px;
   background: #ffffff;
   text-align: center;
-  max-width: 640px;
+  max-width: 540px;
 }
 
 .vp-doc figure.book-figure img {
   display: block;
   margin: 0 auto;
   max-width: 100%;
-  max-height: 680px;
+  max-height: 640px;
   width: auto;
   height: auto;
 }
