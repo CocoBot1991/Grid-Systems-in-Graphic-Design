@@ -14,25 +14,25 @@ The type area is invariably surrounded by a marginal zone. For one thing, there 
 4 pages the plates are continued to the edge of the printed page, i. e. printed in maximum size. Usually such bled-off pages are combined with those provided with margins. Given good layout such a design can look more generous.
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p040-01.webp&quot;)" alt="Dull margin proportions" loading="lazy" />
-  <figcaption>Dull margin proportions</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p040-01.webp&quot;)" alt="Fig. 1: Dull margin proportions" loading="lazy" />
+  <figcaption>Fig. 1: Dull margin proportions</figcaption>
 </figure>
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p040-02.webp&quot;)" alt="Functionally inadequate margins" loading="lazy" />
-  <figcaption>Functionally inadequate margins</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p040-02.webp&quot;)" alt="Fig. 2: Functionally inadequate margins" loading="lazy" />
+  <figcaption>Fig. 2: Functionally inadequate margins</figcaption>
 </figure>
 
 Margins and their proportions, i. e. their relationship to each other in size, can have a marked influence on the impression created by a page of print. If they are too small, the reader feels the page is overfull, and he also unknowingly reacts adversely to the fact that his fingers obscure the text and pictures when he is holding the book or brochure. If the margins are too large, it is difficult to avoid a sense of extravagance and the feeling that an exiguous text has been made to go a long way. Conversely, a well-balanced and proportioned relationship between the margins on sides, head and tail can produce an agreeable and restful impression. All great typographers have given the problem of the margin their closest attention. A margin of sufficient size is also a technical necessity. During make-ready and cutting, the trimming of a page may make as much as 5mm difference in an unfavourable case. Example 1 shows a type and picture area which is placed too high optically. As a result the type area seems to be taking flight upwards.
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p041-01.webp&quot;)" alt="Badly proportioned margins" loading="lazy" />
-  <figcaption>Badly proportioned margins</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p041-01.webp&quot;)" alt="Fig. 3: Badly proportioned margins" loading="lazy" />
+  <figcaption>Fig. 3: Badly proportioned margins</figcaption>
 </figure>
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p041-02.webp&quot;)" alt="Well-proportioned margins" loading="lazy" />
-  <figcaption>Well-proportioned margins</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/11-margin-proportions/fig-p041-02.webp&quot;)" alt="Fig. 4: Well-proportioned margins" loading="lazy" />
+  <figcaption>Fig. 4: Well-proportioned margins</figcaption>
 </figure>
 
 In example 2 the type and picture area is too low; it looks as if it is falling out of the page. In this case the two side margins are of the same size. This lack of contrast is unpleasant and looks wishy-washy. Example 3 shows a grid area which is well placed on the page in regard to depth. But the head and side margins are the same size, and again this is unsatisfactory. Margins of the same size can never result in an interesting page design; they always create an impression of indecision and dullness.

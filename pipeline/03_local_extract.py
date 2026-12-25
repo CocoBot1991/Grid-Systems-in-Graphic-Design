@@ -176,7 +176,7 @@ def lines_to_paragraphs(columns: list[list[dict]], lang: str) -> list[dict]:
     return blocks
 
 
-def extract_en_page(pdf_page_obj, chapter: dict, book_page: int, pdf_page: int, zh_png: Path) -> dict:
+def extract_en_page(pdf_page_obj, chapter: dict, book_page: int, pdf_page: int, zh_png: Path, fig_start_index: int = 1) -> dict:
     """用 pdfplumber 提取英文原版左半页（过滤右半页德语栏），并关联高清图例。"""
     w, h = float(pdf_page_obj.width), float(pdf_page_obj.height)
     words = pdf_page_obj.extract_words(keep_blank_chars=False, use_text_flow=False)
@@ -268,7 +268,9 @@ def extract_en_page(pdf_page_obj, chapter: dict, book_page: int, pdf_page: int, 
 
         for idx, bbox in enumerate(fig_boxes):
             fig_id = f"fig-p{book_page:03d}-{idx+1:02d}"
-            cap = caps[idx] if idx < len(caps) else f"Example {idx+1} (p. {book_page})"
+            raw_cap = caps[idx] if idx < len(caps) else f"Illustration (p. {book_page})"
+            fig_num = fig_start_index + idx
+            cap = raw_cap if re.match(r"^(Fig\.?|Figure|Example)\s*\d+", raw_cap, re.I) else f"Fig. {fig_num}: {raw_cap}"
             figures.append({
                 "id": fig_id,
                 "bbox_norm_1000": bbox,
@@ -301,7 +303,7 @@ def extract_en_page(pdf_page_obj, chapter: dict, book_page: int, pdf_page: int, 
     }
 
 
-def extract_zh_page(png_path: Path, chapter: dict, book_page: int, pdf_page: int) -> dict:
+def extract_zh_page(png_path: Path, chapter: dict, book_page: int, pdf_page: int, fig_start_index: int = 1) -> dict:
     """调用 macOS 原生 Apple Vision 提取中文扫描页文字，并结合图像检测提取图例框。"""
     bin_path = ensure_vision_binary()
     res = subprocess.run([str(bin_path), str(png_path), "zh"], capture_output=True, text=True)
@@ -340,7 +342,9 @@ def extract_zh_page(png_path: Path, chapter: dict, book_page: int, pdf_page: int
     caption_lines.sort(key=lambda l: l["bbox"][1])
     for idx, bbox in enumerate(fig_boxes):
         fig_id = f"fig-p{book_page:03d}-{idx+1:02d}"
-        cap = caption_lines[idx]["text"].strip() if idx < len(caption_lines) else f"图例（第 {book_page} 页）"
+        raw_cap = caption_lines[idx]["text"].strip() if idx < len(caption_lines) else f"网格示意图（第 {book_page} 页）"
+        fig_num = fig_start_index + idx
+        cap = raw_cap if re.match(r"^图\s*\d+", raw_cap) else f"图 {fig_num}：{raw_cap}"
         figures.append({
             "id": fig_id,
             "bbox_norm_1000": bbox,
@@ -395,6 +399,7 @@ def main():
                 offset = spec["book"]["pdf_offsets"][lang]
                 out_dir = PROJECT_ROOT / "workspace" / "ocr" / lang / ch_id
                 out_dir.mkdir(parents=True, exist_ok=True)
+                fig_counter = 1
                 for bp in range(ch["book_page_start"], ch["book_page_end"] + 1):
                     out_json = out_dir / f"p{bp:03d}.json"
                     if out_json.exists() and not args.force:
@@ -403,11 +408,13 @@ def main():
                     zh_png = PROJECT_ROOT / "workspace" / "rendered" / "zh" / ch_id / f"p{bp:03d}.png"
                     if lang == "en":
                         pdf_p = bp + offset
-                        data = extract_en_page(en_pdf_handle.pages[pdf_p - 1], ch, bp, pdf_p, zh_png)
+                        data = extract_en_page(en_pdf_handle.pages[pdf_p - 1], ch, bp, pdf_p, zh_png, fig_start_index=fig_counter)
+                        fig_counter += len(data.get("figures", []))
                     else:
                         if not zh_png.exists():
                             raise FileNotFoundError(f"缺少渲染图，请先运行 02_render_pages.py: {zh_png}")
-                        data = extract_zh_page(zh_png, ch, bp, bp + offset)
+                        data = extract_zh_page(zh_png, ch, bp, bp + offset, fig_start_index=fig_counter)
+                        fig_counter += len(data.get("figures", []))
                     out_json.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
                     print(f"[OK] {lang} {ch_id} p.{bp} -> {out_json} (blocks={len(data['blocks'])}, figures={len(data['figures'])})")
     finally:
