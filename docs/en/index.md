@@ -16,8 +16,8 @@ hero:
 features:
   - title: Author
     details: Josef Müller-Brockmann (1914–1996), a leading figure of the Swiss International Typographic Style.
-  - title: Grid & Proportion
-    details: From paper formats, column width, and leading to constructing 8-, 20-, and 32-field typographic grids.
-  - title: From Print to Space
-    details: Extending constructive order across books, periodicals, corporate identity, and three-dimensional exhibitions.
+  - title: Translation & Edition
+    details: English version by D. Q. Stephenson (Niggli Verlag, 1981); Simplified Chinese translation by Xu Chenxi & Zhang Pengyu, supervised by Yang Linqing & Liu Qing (2016).
+  - title: Grid & Spatial Order
+    details: From paper formats, column width, and leading to 8-, 20-, and 32-field grids across print, corporate identity, and exhibition spaces.
 ---
