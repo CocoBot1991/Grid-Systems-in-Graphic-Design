@@ -9,27 +9,25 @@ import { withBase } from 'vitepress'
 
 # 32 格网格系统中的文字与图片
 
-The wide range of layout possibilities afforded by the grid with 20 fields is extended even farther by the 32-field grid with its almost unlimited number of design solutions. With the increase in the number of grid fields, the gradation of the pictures, i.e. the differences in their size, can be exploited with more subtlety.At the same time the designer is enabled to activate the picture area with grater intensity and to introduce more complex rhythms. The possibility of ringing the Changes on large and small, colour and black-andwhite, and dark and light pictures is a source of fascination to every intelligent and imaginative designer.From the material point of view, the area with 32 grid fields affords space for a large number of illustrations.This can be of great importance if a firm making an extensive range of products wishes to illustrate as many of them as it can, or if a travel agency wants to illustrate the holidays it can offer.A picture grid with 32 fields affords a range of solutions which covers virtually every type of work but it requires in the designer a high degree of self-discipline if Iucid arrangement, clarity and order are not to degenerate into confusion. This book "Grid Systems in Graphic Design”is also designed with 32 grid fields in the DIN A4 format. The titles are set in 12-pt. semibold Helvetica display sans serif, the text in 9-pt.roman with 3-pt. leading, the captions in 7-pt. roman with 1-pt. leading.The type area has 2 columns with 9-pt. text and 4 columns with 7-pt. captions.Figs. pp. 88/89 Dimensions for type areas and picture grids with 32 fields.Like the example with 20 fields, the picture grid with 32 fields should also be provided with exact dimenSions. In this way the designer will avoid unclear points in his own work and also in his dealings with the printer. Compared with the type area with 20 grids, the 32-field version enormously extends the scope for variations.
-
 相对于20格网格系统，32格网格系统可以为设计师提供更多的可能性，甚至几乎是无限的可能性。随着单元网格数量的不断递增，我们就可以进一步看到更为精妙的版面变化。同时，它还可以激发设计师创造出更为丰富的节奏。如果设计师足够智慧和富有想象力，那么连图片的各种变化（如尺寸大小、四色和单色、明度变化等）都会成为他的设计资源。
 
 从设计素材的角度来看，32格网格系统为图片提供了更为丰富的空间布局。尤其是对于那些需要展示更多产品图片的公司，或者那些需要增加更多风景图片的旅游机构。
 
 32格网格系统提供了非常多的编排方案，几乎涵盖了所有类型的版面设计。如果设计师想要利用这个系统来使设计变得更加清晰和有序，那么他就必须具备高度的自律性。
 
-值得一提的是这本名为《平面设计中的网格系统》的书也是在标准A4的开本上利用32格网格系统设计的。英文版的标题字体采用了无衬线字体Helvetica的半粗体，字号为12点；正文字体采用的是罗马正体，字号为9点，行距为12点；图注字体也采用的是罗马正体，字号为7点，行距为8点（如本页左栏）1。
+值得一提的是这本名为《平面设计中的网格系统》的书也是在标准A4的开本上利用32格网格系统设计的。英文版的标题字体采用了无衬线字体Helvetica的半粗体，字号为12点；正文字体采用的是罗马正体，字号为9点，行距为12点；图注字体也采用的是罗马正体，字号为7点，行距为8点（如本页左栏）。
 
 版心分为四栏，其中两栏用于正文（字号为9点），四栏用于图注（字号为7点）。
 
 图88页和89页
 
-12.译者注：本贡左栏保留了此书英文版第左页标明了在32格网格系统中版87页的英文标题、正文和图注，用来对应心与图片网格的具体尺寸。与20格网
-
 <div class="book-spread">
 
 <div class="spread-text">
 
-文中提到的字号和行距，以及与32格网格格系统一样，32格网格系统也需要精系统的关系。确的尺寸。这样才能让设计师在设计时和在与印刷厂沟通时避免不明确的地方。与20格网格系统相比，32格网格系统极大地扩展了版面的变化。
+左页标明了在32格网格系统中版心与图片网格的具体尺寸。与20格网格系统一样，32格网格系统也需要精确的尺寸。这样才能让设计师在设计时和在与印刷厂沟通时避免不明确的地方。与20格网格系统相比，32格网格系统极大地扩展了版面的变化。
+
+12.译者注：本页左栏保留了此书英文版第87页的英文标题、正文和图注，用来对应文中提到的字号和行距，以及与32格网格系统的关系。
 
 </div>
 

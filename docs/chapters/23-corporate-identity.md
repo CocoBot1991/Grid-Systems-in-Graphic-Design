@@ -39,106 +39,79 @@ import { withBase } from 'vitepress'
 
 然而，我们经常见到的设计多是将封面从正文中脱离出来，这似乎是意料之中的现象。因为脱离了正文的约束，封面的设计可以在形式、数量和用色上更加自由。大部分的设计师都会选择这种简单、直接的方法。
 
-1.图录、手册、宣传单的网格系统2.某产品宣传手册的双版面Weishaupt - Werk und Programm
+1. 图录、手册、宣传单的网格系统2.某产品宣传手册的双版面3/4.某公司产品系列手册的前后版面5/6.配件产品手册的内外页一些大型商业公司通常会使用一套标准统一的设计形式和色彩系统来诠释自己的企业形象，并把这些规范制作成VI手册供公司成员遵循和参考。
 
-Typen- und Leistungsibersiche
+在企业形象设计运用网格系统之前，必须要考虑到将来与公司相关的所有文件和资料，以便网格系统可以适用于他们。
 
-選迎
-
-照，
-
-一些大型商业公司通常会使用一
-
-即使公司想要采用一个新的图形套标准统一的设计形式和色彩系统来标志，或是一个字体标志，那么这个新标志也需要依据已有的企业形象法诠释自己的企业形象，井把这些规范制作成VI手册供公司成员遵循和参考。
-
-则来进行设计。在企业形象设计运用网格系统之
-
-这些设计法则必须贯彻始终，印前，必须要考虑到将来与公司相关的刷品、出版物、报表单据、对外通所有文件和资料，以便网格系统可以告、电视媒体传播、展会展览等都应适用于他们。
-
-该得到统一的呈现。
-
-3/4.某公司产品系列手册的前后版面5/6.配件产品手册的内外页Weishaupt in Schwendi
+即使公司想要采用一个新的图形标志，或是一个字体标志，那么这个新标志也需要依据已有的企业形象法则来进行设计。
 
 <div class="book-spread">
 
 <div class="spread-text">
 
-Was bietet Schwendi noch？
+这些设计法则必须贯彻始终，印刷品、出版物、报表单据、对外通告、电视媒体传播、展会展览等都应该得到统一的呈现。
 
-Weishaupt-Zubehortelliste V71另外值得一提的是，色彩的设计对企业形象也有着重要的影响。
+另外值得一提的是，色彩的设计对企业形象也有着重要的影响。
 
 </div>
 
 <div class="spread-media">
 
 <figure class="book-figure">
-  <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p136-01.webp&quot;)" alt="图 1：1.图录、手册、宣传单的网格系统" loading="lazy" />
-  <figcaption>图 1：1.图录、手册、宣传单的网格系统</figcaption>
+  <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p136-full.webp&quot;)" alt="图：Weishaupt 企业宣传册与产品手册版面（第 136 页）" loading="lazy" />
+  <figcaption>图：Weishaupt 企业宣传册与产品手册版面（第 136 页）</figcaption>
 </figure>
 
 </div>
 
 </div>
 
+<div class="book-spread">
+
+<div class="spread-text">
+
 7/14.产品手册的标题页面
-
-Das Weishaupt-Programm
-
-1970/71|Weishuupt-Gesbrerner Tye WG
-
-Das Weishaupt•Programm
-
-1976/77|Woishaupt•Obrerner Typ w
-
-Weishaupt -Oibrenner Typ U
-
-Weishaupt Oibrenner Typen Monarch und R
 
 网格设计为所有印刷品的设计奠定了基础，包括所有宣传手册的封面和内页。字体和字号也保持一致。
 
-宣传手册的封面主要用于展示系列产品，为了便于区分，封面采用了特殊的摄影图片作为产品的背景。每个系列的产品介绍了其应用领域，如家庭住宅、房产开发、街区、学校建Natigatorft Gnrer otea ppen Gl und Ral
-
-Weishaupt-Gasbrenner Typ UG
-
-Zweistoftbrenner Typ UGL
-
-设、工厂重工等等。在内页中，左页的图片与右页展示的产品插图、标题对齐。
+宣传手册的封面主要用于展示系列产品，为了便于区分，封面采用了特殊的摄影图片作为产品的背景。每个系列的产品介绍了其应用领域，如家庭住宅、房产开发、街区、学校建设、工厂重工等等。在内页中，左页的图片与右页展示的产品插图、标题对齐。
 
 30格网格系统
 
 字体：无衬线体
 
-四色印刷开本：A4,29.7 x 21cm 15/16.公司宣传手册的双版面Elektrisches Prifteid
+四色印刷开本：A4,29.7 x21cm
 
-Forschung und Entwicklung
+</div>
 
-fir de Welt von morgen
+<div class="spread-media">
 
-Typen U-
+<figure class="book-figure">
+  <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p137-full.webp&quot;)" alt="图：Weishaupt 产品手册标题页设计（第 137 页）" loading="lazy" />
+  <figcaption>图：Weishaupt 产品手册标题页设计（第 137 页）</figcaption>
+</figure>
 
-bis 10500kW（9000000 kcal/h）
+</div>
 
-上图左侧
-
-上图右侧
-
-红色的文字商标“weishaupt“被其他与公司相关的宣传手册和宣传单的设计也采用了同样的网格系用在所有的出版物上，同时还被用于统。本页案例中的版面标题和前页案该公司所有的货车和商务车上。文字的排列和色彩的设计保持一致，红色例的位置一样，也使用了相同的字体和字号。插图、正文和图注的编排方的商标字体印在车身的一条白色色带式也很统一。
-
-上，自色色带上下均为黄色。
-
-17.公司宣传手册的前后版面18. 贴有公司商标和标准色的送货车Das Welshaupt•Programm
-
-1979/80
-
-weishaupt
+</div>
 
 <div class="book-spread">
 
 <div class="spread-text">
 
-Otrerer Cirremer一
+15/16.公司宣传手册的双版面17.公司宣传手册的前后版面18. 贴有公司商标和标准色的送货车Das Weishaupt•Programm weishaupt
 
-Kurckncemsr该公司其他的宣传媒介都采用了一致的编排方式和色彩，比如：广告牌、橱窗展示、灯光照明等等。
+weishaupt
+
+上图左侧
+
+其他与公司相关的宣传手册和宣传单的设计也采用了同样的网格系统。本页案例中的版面标题和前贡案例的位置一样，也使用了相同的字体和字号。插图、正文和图注的编排方式也很统一。
+
+上图右侧
+
+红色的文字商标“weishaupt“被用在所有的出版物上，同时还被用于该公司所有的货车和商务车上。文字的排列和色彩的设计保持一致，红色的商标字体印在车身的一条白色色带上，白色色带上下均为黄色。
+
+该公司其他的宣传媒介都采用了一致的编排方式和色彩，比如：广告牌、橱窗展示、灯光照明等等。
 
 </div>
 
@@ -162,23 +135,20 @@ Kurckncemsr该公司其他的宣传媒介都采用了一致的编排方式和色
 
 <div class="spread-text">
 
-19. 公司周年纪念册的封面和封底
+19.公司周年纪念册的封面和封底20. 纪念册中的双版面21/22、纪念册中的两个双版面公司周年纪念册的设计也遵循了同样的设计原则。正文和图注都采用了Helvetica字体。每页标题都排在正文之上的空白区域。书脊和扉贡标题的字体与内页的标题一致。
 
-Max Weishaupt
+为了突出周年的喜庆气氛，所有图片和摄影作品全部都采用整页印刷，也就是把所有图片铺满页面，并超过裁切线的边缘。相应地，开本也从常规的A4尺寸（29.7 x21cm）扩大到了30 x25.5cm。
 
-Max Weishaupt Eine Konzeption
-
-20.纪念册中的双版面21/22、纪念册中的两个双版面公司周年纪念册的设计也遵循了超过裁切线的边缘。相应地，开本也从常规的A4尺寸（29.7x21cm）扩同样的设计原则。正文和图注都采用了Helvetica字体。每页标题都排在大到了30 x25.5cm。正文之上的空白区域。书脊和扉贡标纪念册中所有的图片蒹顾视觉美题的字体与内页的标题一致。
-
-学的体验和产品信息的表现，所有图
-
-片均为四色印刷。
-
-为了突出周年的喜庆气氛，所有图片和摄影作品全部都采用整页印刷，也就是把所有图片铺满页面，并
+纪念册中所有的图片兼顾视觉美学的体验和产品信息的表现，所有图片均为四色印刷。
 
 </div>
 
-<div class="spread-media">
+<div class="spread-media multi-grid">
+
+<figure class="book-figure">
+  <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p139-full.webp&quot;)" alt="图：Weishaupt 周年纪念册封面与内页（第 139 页）" loading="lazy" />
+  <figcaption>图：Weishaupt 周年纪念册封面与内页（第 139 页）</figcaption>
+</figure>
 
 <figure class="book-figure">
   <img :src="withBase(&quot;/images/figures/shared/23-corporate-identity/fig-p140-01.webp&quot;)" alt="图 4：网格示意图（第 140 页）" loading="lazy" />
