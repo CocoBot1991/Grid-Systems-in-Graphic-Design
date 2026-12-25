@@ -71,17 +71,12 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: '首页', link: '/' },
-          { text: '开始阅读', link: '/chapters/01-foreword' },
-          { text: '样章（页边距）', link: '/chapters/11-margin-proportions' }
+          { text: '开始阅读', link: '/chapters/01-foreword' }
         ],
         sidebar: buildSidebar('zh'),
         outline: { label: '本页目录', level: [2, 3] },
         docFooter: { prev: '上一章', next: '下一章' },
-        lastUpdated: { text: '最后更新' },
-        editLink: {
-          pattern: `${GITHUB_REPO_URL}/edit/main/docs/:path`,
-          text: '在 GitHub 上纠错此页'
-        }
+        lastUpdated: { text: '最后更新' }
       }
     },
     en: {
@@ -92,17 +87,12 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: 'Home', link: '/en/' },
-          { text: 'Start Reading', link: '/en/chapters/01-foreword' },
-          { text: 'Sample (Margins)', link: '/en/chapters/11-margin-proportions' }
+          { text: 'Start Reading', link: '/en/chapters/01-foreword' }
         ],
         sidebar: buildSidebar('en'),
         outline: { label: 'On this page', level: [2, 3] },
         docFooter: { prev: 'Previous Chapter', next: 'Next Chapter' },
-        lastUpdated: { text: 'Last updated' },
-        editLink: {
-          pattern: `${GITHUB_REPO_URL}/edit/main/docs/:path`,
-          text: 'Edit this page on GitHub'
-        }
+        lastUpdated: { text: 'Last updated' }
       }
     }
   }

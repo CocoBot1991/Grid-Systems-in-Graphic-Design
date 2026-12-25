@@ -56,7 +56,7 @@ def render_pages(chapter_id: str, lang: str, scale: float = 2.5, save_preview_we
                 ratio = 1200 / preview_img.width
                 preview_img = preview_img.resize((1200, int(preview_img.height * ratio)))
             webp_path = os.path.join(preview_dir, f"p{book_p:03d}.webp")
-            preview_img.save(webp_path, format="WEBP", quality=82, method=6)
+            preview_img.save(webp_path, format="WEBP", quality=80, method=4)
 
         rendered.append((book_p, pdf_p, png_path, img.size))
         print(f"Rendered {lang} book p.{book_p} (PDF p.{pdf_p}) -> {png_path} ({img.size[0]}x{img.size[1]})")

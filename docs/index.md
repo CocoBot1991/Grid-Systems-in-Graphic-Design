@@ -7,8 +7,8 @@ hero:
   tagline: Grid Systems in Graphic Design — Josef Müller-Brockmann
   actions:
     - theme: brand
-      text: 开始阅读（第 11 章样章）
-      link: /chapters/11-margin-proportions
+      text: 开始阅读
+      link: /chapters/01-foreword
     - theme: alt
       text: English Edition
       link: /en/

@@ -7,8 +7,8 @@ hero:
   tagline: Josef Müller-Brockmann · Arthur Niggli Ltd. (1981)
   actions:
     - theme: brand
-      text: Start Reading (Ch. 11 Sample)
-      link: /en/chapters/11-margin-proportions
+      text: Start Reading
+      link: /en/chapters/01-foreword
     - theme: alt
       text: 简体中文版
       link: /
