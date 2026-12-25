@@ -7,9 +7,7 @@ bookPages: [175]
 
 Theodor W. Adorno Philosophie der neuen Musik Verlag Ullstein GmbH, Frankfurt/ M-Berlin-Wien, 1972 Walter Amstutz Japanese Emblems and Designs Amstutz De Clivo Press, Zurich.
 
-Rene Berger Die Spracher der Bilder Verlag M. DuMont Schauberg. Koln, 1958 Karl Blossfeldt Urformen der Kunst Verlag Ernst Wasmuth, Tubingen，
-
-Charles Bouleau La geometrie secrete des peintres Aux Editions du Seuil, Paris, 1963
+Rene Berger Die Spracher der Bilder Verlag M. DuMont Schauberg. Koln, 1958 Karl Blossfeldt Urformen der Kunst Verlag Ernst Wasmuth, Tubingen，Charles Bouleau La geometrie secrete des peintres Aux Editions du Seuil, Paris, 1963
 
 A. E. Brinckmann Platz und Monument Ernst Wasmuth AG Berlin, 1923 Erich Buchholz Schriftgeschichte als Kulturgeschichte Verlag des Instituts fur Geosoziologie und Politik，Belnhausen uber Gladbach，Hessen, 1965 Peter Croy Grafik Form + Technik Musterschmidt Gottingen，Gottingen-Frankfurt-Zirich. 1964
 
@@ -19,13 +17,7 @@ Werner Doede Schon schreiben eine Kunst Johann Neudorffer und seine Schule Prest
 
 collection The Museum of Modern Art，New York Ernst Egli Geschichte des Stadtebaues Eugen Rentsch Verlag, Erlenbach-Zurich und Stuttgart, 1959
 
-Wilhelm Fucks Mathematische Musikanalyse und Randomfolgen. Musik und Zufall. Gravesaner Blatter, Gravesano，
-
-I. J. Gelb Von der Keilschrift zum Alphabet Kohlhammer Verlag, Stuttgart，
-
-Gutenberg Jahrbuch 1962 Gutenberg Gesellschaft, Mainz Otto Hagenmaler Der Goldene Schnitt Heinz Moos Veriag, Heidelberg，
-
-Friedrich Herzfeld Musica nova Im Verlag Ullstein, Berlin, 1954
+Wilhelm Fucks Mathematische Musikanalyse und Randomfolgen. Musik und Zufall. Gravesaner Blatter, Gravesano，I. J. Gelb Von der Keilschrift zum Alphabet Kohlhammer Verlag, Stuttgart，Gutenberg Jahrbuch 1962 Gutenberg Gesellschaft, Mainz Otto Hagenmaler Der Goldene Schnitt Heinz Moos Veriag, Heidelberg，Friedrich Herzfeld Musica nova Im Verlag Ullstein, Berlin, 1954
 
 Oldrich Hlasvsa A book of type and design Peter Nevill, London SNTL Publishers of Technical Literature, Prag, 1960 Kosaku Itoh Japanische Familienwappen David Verlag, Tokyo, 1965 Wiliam M. lvins, Jr. Art and Geometry Dover Publications, Inc.，New York, 1964 Hans Jensen Die Schrift in Vergangenheit und Gegenwart VEB Deutscher Verlag der Wissenschaften, Berlin, 1958Andre Studer Architektur, Mensch, Mass Kreis der Freunde von Hans Kayser, Bern, Schriften iiber Harmonik Nr. 2, Bern 1976Systems Arts Council 1972-3, London Walter Szmolyan Josef Matthias Hauer Verlag Elisabeth Lafite, Wien.
 
@@ -37,3 +29,4 @@ Theorie und Praxis der konstruktiven Kunst heute "Exakte Tendenzen Verein fur Ko
     { bookPage: 175, src: '/images/original-pages/zh/p175.webp' }
   ]"
 />
+

@@ -37,3 +37,4 @@ Wichmann Richard / Beall Lester 162（12）Wolowiec Klaus 129Yoshikawa Skizuko 1
     { bookPage: 176, src: '/images/original-pages/zh/p176.webp' }
   ]"
 />
+
